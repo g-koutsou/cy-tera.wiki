@@ -112,11 +112,11 @@ The results should be summarized in a table such as the following:
 
 |  `N` | `(nx, ny, nz, nt)` | `Lx`, `Ly`, `Lz`, `T`  | Performance [GFlop/s] | Speed-up | Efficiency |           Log file                              |
 |-----:|-------------------:|:----------------------:|----------------------:|---------:|-----------:|:-----------------------------------------------:|
-|  `2` | `1,1,1,2`          | `32,32,32,64`          |                 449.3 |     1.00 |       1.00 | [`cg-ngpu2-double-half-L32x32x32xT64.log`](../../tree/master/log-files/quda/parallel/cg-ngpu2-double-half-L32x32x32xT64.log)   |
-|  `4` | `1,1,1,4`          | `32,32,32,128`         |                 897.7 |     1.98 |       0.99 | [`cg-ngpu4-double-half-L32x32x32xT128.log`](../../tree/master/log-files/quda/parallel/cg-ngpu4-double-half-L32x32x32xT128.log)  |
-|  `8` | `1,1,2,4`          | `32,32,64,128`         |                1753.1 |     3.90 |       0.97 | [`cg-ngpu8-double-half-L32x32x64xT128.log`](../../tree/master/log-files/quda/parallel/cg-ngpu8-double-half-L32x32x64xT128.log)  |
-| `16` | `1,2,2,4`          | `32,64,64,128`         |                3410.2 |     7.59 |       0.95 | [`cg-ngpu16-double-half-L32x64x64xT128.log`](../../tree/master/log-files/quda/parallel/cg-ngpu16-double-half-L32x64x64xT128.log) |
-| `32` | `2,2,2,4`          | `64,64,64,128`         |                5757.8 |    12.81 |       0.80 | [`cg-ngpu32-double-half-L64x64x64xT128.log`](../../tree/master/log-files/quda/parallel/cg-ngpu32-double-half-L64x64x64xT128.log) |
+|  `2` | `1,1,1,2`          | `32,32,32,64`          |                 449.3 |     1.00 |       1.00 | [`cg-ngpu2-double-half-L32x32x32xT64.log`](../tree/master/log-files/quda/parallel/cg-ngpu2-double-half-L32x32x32xT64.log)   |
+|  `4` | `1,1,1,4`          | `32,32,32,128`         |                 897.7 |     1.98 |       0.99 | [`cg-ngpu4-double-half-L32x32x32xT128.log`](../tree/master/log-files/quda/parallel/cg-ngpu4-double-half-L32x32x32xT128.log)  |
+|  `8` | `1,1,2,4`          | `32,32,64,128`         |                1753.1 |     3.90 |       0.97 | [`cg-ngpu8-double-half-L32x32x64xT128.log`](../tree/master/log-files/quda/parallel/cg-ngpu8-double-half-L32x32x64xT128.log)  |
+| `16` | `1,2,2,4`          | `32,64,64,128`         |                3410.2 |     7.59 |       0.95 | [`cg-ngpu16-double-half-L32x64x64xT128.log`](../tree/master/log-files/quda/parallel/cg-ngpu16-double-half-L32x64x64xT128.log) |
+| `32` | `2,2,2,4`          | `64,64,64,128`         |                5757.8 |    12.81 |       0.80 | [`cg-ngpu32-double-half-L64x64x64xT128.log`](../tree/master/log-files/quda/parallel/cg-ngpu32-double-half-L64x64x64xT128.log) |
 
 In this table, speed-up is with respect to the first row `(N=2)`. The Efficiency is given by:
 
@@ -192,9 +192,9 @@ For preparing these guidelines, qphix was run in so-called native mode, which sh
 
 | Precision | Op eo [Gflop/s] | Op full [Gflop/s] | CG [Gflop/s] | BiCGstab [Gflop/s] |  Log file                         |
 |:---------:|----------------:|------------------:|-------------:|-------------------:|:---------------------------------:|
-| `half`      | 386.4           | 387.7             | 267.9        | 209.3              | [`qphix-half-L32T64.log`](x)      |
-| `single`    | 256.6           | 248.6             | 178.9        | 145.5              | [`qphix-single-L32T64.log`](x)    |
-| `double`    | 120.6           | 117.7             |  89.3        |  85.9              | [`qphix-double-L32T64.log`](x)    |
+| `half`      | 386.4           | 387.7             | 267.9        | 209.3              | [`qphix-half-L32T64.log`](../tree/master/log-files/qphix/single/qphix-half-L32T64.log)      |
+| `single`    | 256.6           | 248.6             | 178.9        | 145.5              | [`qphix-single-L32T64.log`](../tree/master/log-files/qphix/single/qphix-half-L32T64.log)    |
+| `double`    | 120.6           | 117.7             |  89.3        |  85.9              | [`qphix-double-L32T64.log`](../tree/master/log-files/qphix/single/qphix-half-L32T64.log)    |
 
 
 The “Dslash eo” column is taken from the even/odd part of the benchmark. This is taken as the best performance under sections beginning with `Timing on cb=$c isign=$s` with `$c` either `0` or `1` and `$s` either `1` or `-1`. 
@@ -218,17 +218,17 @@ The results should be summarized in a table such as the following:
 
 |`N` | `(nx, ny, nz, nt)` | `Lx, Ly, Lz, T` | Precision | CG Performance [GFlop/s] | Speed-up | Efficiency | Log file |
 |---:|:---:|:---:|:---:|---:|---:|---:|:---:|
-| `1` | `1,1,1,1` | `48,48,48,24` |  Half | 279 | 1.00 | 1.00  | [`qphix-nphi1-h-L48x48x48xT24.log`]()
-|   |         |             |Single | 176 | 1.00 | 1.00  | [`qphix-nphi1-s-L48x48x48xT24.log`]()
-|   |         |             |Double | 86 | 1.00 | 1.00   | [`qphix-nphi1-d-L48x48x48xT24.log`]()
-| `2` | `1,1,1,2` | `48,48,48,48` | Half | 435 | 1.56 | 0.78   | [`qphix-nphi2-h-L48x48x48xT48.log`]()
-|   |         |             | Single | 254 | 1.44 | 0.72 | [`qphix-nphi2-s-L48x48x48xT48.log`]()
-|   |         |             | Double | 133 | 1.55 | 0.77 | [`qphix-nphi2-d-L48x48x48xT48.log`]()
-| `3` | `1,1,1,3` | `48,48,48,72` | Half  | 597  | 2.13 | 0.71 | [`qphix-nphi3-h-L48x48x48xT72.log`]()
-|   |         |             | Single | 380 | 2.16 | 0.72 | [`qphix-nphi3-s-L48x48x48xT72.log`]()
-|   |         |             | Double | 198 | 2.30 | 0.77 | [`qphix-nphi3-d-L48x48x48xT72.log`]()
-| `4` | `1,1,1,4` | `48,48,48,96` | Half | 742 | 2.66 | 0.66   | [`qphix-nphi4-h-L48x48x48xT96.log`]()
-|   |         |            | Single | 501 | 2.85 | 0.71  | [`qphix-nphi4-s-L48x48x48xT96.log`]()
-|   |         |            | Double | 262 | 3.05 | 0.76  | [`qphix-nphi4-d-L48x48x48xT96.log`]()
+| `1` | `1,1,1,1` | `48,48,48,24` |  Half | 279 | 1.00 | 1.00  | [`qphix-nphi1-h-L48x48x48xT24.log`](../tree/master/log-files/qphix/parallel/qphix-nphi1-h-L48x48x48xT24.log)
+|   |         |             |Single | 176 | 1.00 | 1.00  | [`qphix-nphi1-s-L48x48x48xT24.log`](../tree/master/log-files/qphix/parallel/qphix-nphi1-s-L48x48x48xT24.log)
+|   |         |             |Double | 86 | 1.00 | 1.00   | [`qphix-nphi1-d-L48x48x48xT24.log`](../tree/master/log-files/qphix/parallel/qphix-nphi1-d-L48x48x48xT24.log)
+| `2` | `1,1,1,2` | `48,48,48,48` | Half | 435 | 1.56 | 0.78   | [`qphix-nphi2-h-L48x48x48xT48.log`](../tree/master/log-files/qphix/parallel/qphix-nphi2-h-L48x48x48xT48.log)
+|   |         |             | Single | 254 | 1.44 | 0.72 | [`qphix-nphi2-s-L48x48x48xT48.log`](../tree/master/log-files/qphix/parallel/qphix-nphi2-s-L48x48x48xT48.log)
+|   |         |             | Double | 133 | 1.55 | 0.77 | [`qphix-nphi2-d-L48x48x48xT48.log`](../tree/master/log-files/qphix/parallel/qphix-nphi2-d-L48x48x48xT48.log)
+| `3` | `1,1,1,3` | `48,48,48,72` | Half  | 597  | 2.13 | 0.71 | [`qphix-nphi3-h-L48x48x48xT72.log`](../tree/master/log-files/qphix/parallel/qphix-nphi3-h-L48x48x48xT72.log)
+|   |         |             | Single | 380 | 2.16 | 0.72 | [`qphix-nphi3-s-L48x48x48xT72.log`](../tree/master/log-files/qphix/parallel/qphix-nphi3-s-L48x48x48xT72.log)
+|   |         |             | Double | 198 | 2.30 | 0.77 | [`qphix-nphi3-d-L48x48x48xT72.log`](../tree/master/log-files/qphix/parallel/qphix-nphi3-d-L48x48x48xT72.log)
+| `4` | `1,1,1,4` | `48,48,48,96` | Half | 742 | 2.66 | 0.66   | [`qphix-nphi4-h-L48x48x48xT96.log`](../tree/master/log-files/qphix/parallel/qphix-nphi4-h-L48x48x48xT96.log)
+|   |         |            | Single | 501 | 2.85 | 0.71  | [`qphix-nphi4-s-L48x48x48xT96.log`](../tree/master/log-files/qphix/parallel/qphix-nphi4-s-L48x48x48xT96.log)
+|   |         |            | Double | 262 | 3.05 | 0.76  | [`qphix-nphi4-d-L48x48x48xT96.log`](../tree/master/log-files/qphix/parallel/qphix-nphi4-d-L48x48x48xT96.log)
 
 As can be easily confirmed the local problem size for the above is fixed to `(48,48,48,24)`. The above results were obtained on a cluster system of four nodes, using one 7110P Xeon Phi per node. The twelve log files must be attached to the tender.
