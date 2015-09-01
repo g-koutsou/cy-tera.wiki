@@ -51,8 +51,21 @@ For a single GPU, first run the `./quda/tests/invert_test` program, e.g.:
 mpiexec –n 1 ./quda/tests/invert_test --sdim <L> --tdim <T> --prec double --prec_sloppy half --dslash_type clover
 ```
 
-One should run this twice for each set of parameters. In the first run QUDA sweeps over a number of possible thread and block choices and stores the optimal. In this first run the performance obtained is unreliable because it is contaminated by the tuning time. In the second run QUDA will use the tuned parameters (provided `QUDA_RESOURCE_PATH` was set during the first run) giving more representative performance results.
-One should use powers of 2, or 3 times a power of two for `L`, and `T = 2xL`. One should then increase `L` until the maximum problem size allowable by memory is achieved. For instance, on an NVIDIA Kepler K20X card which has 6GB of Graphics Memory, the maximum `L`, `T` allowed is `L=32`, `T=64`. An example of the output of the entire run is given in the file named `cg-ngpu1-double-half-L32T64.log`. The number to quote is the GFlop/sec of the entire linear solver which in the file provided is given on the line:
+One should run this twice for each set of parameters. In the first run
+QUDA sweeps over a number of possible thread and block choices and
+stores the optimal. In this first run the performance obtained is
+unreliable because it is contaminated by the tuning time. In the
+second run QUDA will use the tuned parameters (provided
+`QUDA_RESOURCE_PATH` was set during the first run) giving more
+representative performance results.  One should use powers of 2, or 3
+times a power of two for `L`, and `T = 2xL`. One should then increase
+`L` until the maximum problem size allowable by memory is
+achieved. For instance, on an NVIDIA Kepler K20X card which has 6GB of
+Graphics Memory, the maximum `L`, `T` allowed is `L=32`, `T=64`. An
+example of the output of the entire run is given in the file named
+[`cg-ngpu1-double-half-L32T64.log`](../tree/master/log-files/quda/single/cg-ngpu1-double-half-L32T64.log). The
+number to quote is the GFlop/sec of the entire linear solver which in
+the file provided is given on the line:
 
 ```
 Done: 24 iter / 1.14104 secs = 229.881 Gflops, total time = 5.77 secs 
@@ -64,16 +77,23 @@ In addition, three runs are required for the single GPU case. These should be ca
 mpiexec –n 1 ./quda/tests/dslash_test --sdim <L> --tdim <T> --prec <PREC> --dslash_type clover
 ```
 
-using the values of `L`, `T` obtained above and for three values of `<PREC>`, namely: `half`, `single`, and `double`. Examples are provided in the files `dslash-ngpu1-half-L32T64.log`, `dslash-ngpu1-single-L32T64.log` and `dslash-ngpu1-double-L32T64.log`. The number to quote is the line beginning with `GFLOPS = `. The tenderers should provide these four files and the following summary table:
+using the values of `L`, `T` obtained above and for three values of
+`<PREC>`, namely: `half`, `single`, and `double`. Examples are
+provided in the files
+[`dslash-ngpu1-half-L32T64.log`](../tree/master/log-files/quda/single/dslash-ngpu1-half-L32T64.log),
+[`dslash-ngpu1-single-L32T64.log`](../tree/master/log-files/quda/single/dslash-ngpu1-single-L32T64.log) and
+[`dslash-ngpu1-double-L32T64.log`](../tree/master/log-files/quda/single/dslash-ngpu1-double-L32T64.log). The number to quote is the line
+beginning with `GFLOPS = `. The tenderers should provide these four
+files and the following summary table:
 
 **Problem size:** `L = 32, T = 64`
 
 |    Test program    |     Precision     | Performance [Gflop/s] |                 Log file                   |
 |:------------------:|:-----------------:|:---------------------:|:------------------------------------------:|
-|  `invert_test` | `half/double` |                 229.9 | [`cg-ngpu1-double-half-L32T64.log`](x) |
-|  `dslash_test` |   `half`      |                 456.1 | [`dslash-ngpu1-half-L32T64.log`](x)    |
-|  `dslash_test` |  `single`     |                 231.2 | [`dslash-ngpu1-single-L32T64.log`](x)  |
-|  `dslash_test` |  `double`     |                 114.9 | [`dslash-ngpu1-double-L32T64.log`](x)  |
+|  `invert_test` | `half/double` |                 229.9 | [`cg-ngpu1-double-half-L32T64.log`](../tree/master/log-files/quda/single/cg-ngpu1-double-half-L32T64.log) |
+|  `dslash_test` |   `half`      |                 456.1 | [`dslash-ngpu1-half-L32T64.log`](../tree/master/log-files/quda/single/dslash-ngpu1-half-L32T64.log)    |
+|  `dslash_test` |  `single`     |                 231.2 | [`dslash-ngpu1-single-L32T64.log`](../tree/master/log-files/quda/single/dslash-ngpu1-single-L32T64.log)  |
+|  `dslash_test` |  `double`     |                 114.9 | [`dslash-ngpu1-double-L32T64.log`](../tree/master/log-files/quda/single/dslash-ngpu1-double-L32T64.log)  |
 
 The tenderers are expected to provide the four files listed under the Log file column.
 
@@ -92,13 +112,11 @@ The results should be summarized in a table such as the following:
 
 |  `N` | `(nx, ny, nz, nt)` | `Lx`, `Ly`, `Lz`, `T`  | Performance [GFlop/s] | Speed-up | Efficiency |           Log file                              |
 |-----:|-------------------:|:----------------------:|----------------------:|---------:|-----------:|:-----------------------------------------------:|
-|  `2` | `1,1,1,2`          | `32,32,32,64`          |                 449.3 |     1.00 |       1.00 | [`cg-ngpu2-double-half-L32x32x32xT64.log`](x)   |
-|  `4` | `1,1,1,4`          | `32,32,32,128`         |                 897.7 |     1.98 |       0.99 | [`cg-ngpu4-double-half-L32x32x32xT128.log`](x)  |
-|  `8` | `1,1,2,4`          | `32,32,64,128`         |                1753.1 |     3.90 |       0.97 | [`cg-ngpu8-double-half-L32x32x64xT128.log`](x)  |
-| `16` | `1,2,2,4`          | `32,64,64,128`         |                3410.2 |     7.59 |       0.95 | [`cg-ngpu16-double-half-L32x64x64xT128.log`](x) |
-| `32` | `2,2,2,4`          | `64,64,64,128`         |                5757.8 |    12.81 |       0.80 | [`cg-ngpu32-double-half-L64x64x64xT128.log`](x) |
-
-
+|  `2` | `1,1,1,2`          | `32,32,32,64`          |                 449.3 |     1.00 |       1.00 | [`cg-ngpu2-double-half-L32x32x32xT64.log`](../../tree/master/log-files/quda/parallel/cg-ngpu2-double-half-L32x32x32xT64.log)   |
+|  `4` | `1,1,1,4`          | `32,32,32,128`         |                 897.7 |     1.98 |       0.99 | [`cg-ngpu4-double-half-L32x32x32xT128.log`](../../tree/master/log-files/quda/parallel/cg-ngpu4-double-half-L32x32x32xT128.log)  |
+|  `8` | `1,1,2,4`          | `32,32,64,128`         |                1753.1 |     3.90 |       0.97 | [`cg-ngpu8-double-half-L32x32x64xT128.log`](../../tree/master/log-files/quda/parallel/cg-ngpu8-double-half-L32x32x64xT128.log)  |
+| `16` | `1,2,2,4`          | `32,64,64,128`         |                3410.2 |     7.59 |       0.95 | [`cg-ngpu16-double-half-L32x64x64xT128.log`](../../tree/master/log-files/quda/parallel/cg-ngpu16-double-half-L32x64x64xT128.log) |
+| `32` | `2,2,2,4`          | `64,64,64,128`         |                5757.8 |    12.81 |       0.80 | [`cg-ngpu32-double-half-L64x64x64xT128.log`](../../tree/master/log-files/quda/parallel/cg-ngpu32-double-half-L64x64x64xT128.log) |
 
 In this table, speed-up is with respect to the first row `(N=2)`. The Efficiency is given by:
 
