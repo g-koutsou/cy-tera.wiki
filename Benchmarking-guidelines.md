@@ -1,12 +1,34 @@
-# Instructions for benchmark report 
-Tenders should supply a benchmark report for every system configuration proposed. Two sets of instructions are provided, one for Intel Xeon Phi “Knights Landing” systems and one for NVIDIA “Pascal” GPUs. Since these devices are not available at the time of writing of this tender, the examples provided were obtained on currently available generations of accelerators. As information of the new accelerators becomes available, the instructions may be adapted. The instructions will therefore be maintained on this website under. Interested tenderers can subscribe to the RSS feed of this URL such that they are notified of any changes to these instructions. It is assumed these instructions will be followed in a command line interface, within BASH or a similar shell.
-We begin with instructions for the GPUs. The instructions for the Xeon Phi follow, with references to the GPU instructions when this is necessary.
+# Instructions for benchmark report
+
+Tenders should supply a benchmark report for every system
+configuration proposed. Two sets of instructions are provided, one for
+Intel Xeon Phi “Knights Landing” systems and one for NVIDIA “Pascal”
+GPUs. Since these devices are not available at the time of writing of
+this tender, the examples provided were obtained on currently
+available generations of accelerators. As information of the new
+accelerators becomes available, the instructions may be adapted. The
+instructions will therefore be maintained on this website. Interested
+tenderers can subscribe to the [RSS feed of this
+wiki](https://github.com/g-koutsou/cy-tera/wiki.atom) such that they
+are notified of any changes to these instructions. Alternatively they
+may contact the Contracting Authority directly and ask to be notified of any changes.
+
+It is assumed these instructions will be followed in a command line
+interface, within BASH or a similar shell.  We begin with instructions
+for the GPUs. The instructions for the Xeon Phi follow, with
+references to the GPU instructions when this is necessary.
+
 ## NVIDIA Pascal GPUs
-For NVIDIA GPUs, this tender requires benchmarks using the QUDA open source community code. The source code can be obtained via github:
+
+For NVIDIA GPUs, this tender requires benchmarks using the QUDA open
+source community code. The source code can be obtained via github:
 
 [https://github.com/lattice/quda](https://github.com/lattice/quda)
 
-These instructions were checked using quda version 7.1, but should be applicable to upcoming versions of quda. The Contracting Authority will carry out this evaluation with upcoming versions and may update these instructions when necessary.
+These instructions were checked using quda version 7.1, but should be
+applicable to upcoming versions of quda. The Contracting Authority
+will carry out this evaluation with upcoming versions and may update
+these instructions when necessary.
 
 ### Obtaining and compiling QUDA
 Once quda has been cloned from github:
