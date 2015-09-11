@@ -10,8 +10,7 @@ accelerators becomes available, the instructions may be adapted. The
 instructions will therefore be maintained on this website. Interested
 tenderers can subscribe to the [RSS feed of this
 wiki](https://github.com/g-koutsou/cy-tera/wiki.atom) such that they
-are notified of any changes to these instructions. Alternatively they
-may contact the Contracting Authority directly and ask to be notified of any changes.
+are notified of any changes to these instructions.
 
 It is assumed these instructions will be followed in a command line
 interface, within BASH or a similar shell.  We begin with instructions
