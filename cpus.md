@@ -114,10 +114,8 @@ or Xeon Phi benchmark and the storage I/O benchmark. An example using
 |  `2048`|         `8,8,8,4`  |                5172.1 |     2.94 |       0.73 | 1.0                        |
 |  `4096`|         `8,8,8,8`  |                7186.0 |     4.09 |       0.51 | 0.7                        |
 
-#### Example output using 512 cores of SuperMUC (Haswell partition):
+An example output using 1024 cores of SuperMUC (Haswell partition) is attached [here](../cy-tera/log-files/lat48c96-proc8x8x4x4.log).
 
-```Plain
-```
 
 [mg]: http://github.com/sbacchio/DDalphaAMG
 [qhg]: http://github.com/g-koutsou/QuaHoG
