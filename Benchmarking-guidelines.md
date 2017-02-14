@@ -126,5 +126,5 @@ __must__ make available:
 [hs-quda]: https://github.com/g-koutsou/hadstruct-progs/tree/quda
 [nucleons]: https://
 [mesons]: https://
-[gpu-log]: ../gpu-log.txt
-[cpu-log]: ../cpu-log.txt
+[gpu-log]: ./gpu-log.txt
+[cpu-log]: ./cpu-log.txt
