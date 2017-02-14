@@ -10,7 +10,7 @@ providing interfaces to two solver libraries:
 
 * [`QUDA`][quda] for NVIDIA GPUs
 
-#### Dependencies and order of build:
+## Dependencies and order of build:
 1. Build the [c-lime][lime], [Mini-XML][mxml], and [HDF5][hdf5]
    libraries, which are dependencies. The first two are fairly
    straight forward. The latter needs to be compiled with parallel
@@ -47,7 +47,7 @@ providing interfaces to two solver libraries:
     dependencies that have been built in the previous
     steps. Successful compilation will result in the binary `main`.
 
-#### Running the benchmarks
+## Running the benchmarks
 
 The program to run is `main`, the result of the last step. The single
 input data-set is the gauge-field configuration, which we make available on
@@ -75,7 +75,7 @@ entries in `tests/run.ini.xml` that should be modified are:
   be `px*py*pz*pt`. When using QUDA and GPUs, only one MPI rank per
   GPU can be used.
 
-#### Reporting requirements
+## Reporting requirements
 
 The benchmark __must__ be run on the __whole system__. Tenderers
 __must__ make available:
