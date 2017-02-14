@@ -1,0 +1,153 @@
+Plaquette = 0.6036100388
+BASIS4: tmLQCD basis
+antiperiodic in time boundary conditions
+Configuration stored...
+average plaquette: 0.6036100388434
+initial definition --- depth: 0
+depth: 0, time spent for setting up next coarser operator: 2.119307 seconds
+initial definition --- depth: 1
+depth: 1, time spent for setting up next coarser operator: 0.137201 seconds
+
+initial coarse grid correction is defined
+elapsed time: 8.444782 seconds
+
++----------------------------------------------------------+
+| 3-level method                                           |
+| postsmoothing K-cycle                                    |
+| FGMRES + red-black multiplicative Schwarz                |
+|          restart length: 30                              |
+|                      m0: -0.358175                       |
+|                     csw: +1.575510                       |
+|                      mu: +0.000900                       |
++----------------------------------------------------------+
+|   preconditioner cycles: 1                               |
+|            inner solver: minimal residual iteration      |
+|               precision: single                          |
++---------------------- depth  0 --------------------------+
+|          global lattice: 128 64  64  64                  |
+|           local lattice: 16  8   8   8                   |
+|           block lattice: 4   4   4   4                   |
+|        post smooth iter: 4                               |
+|     smoother inner iter: 4                               |
+|              setup iter: 5                               |
+|            test vectors: 36                              |
++---------------------- depth  1 --------------------------+
+|          global lattice: 32  16  16  16                  |
+|           local lattice: 4   2   2   2                   |
+|           block lattice: 2   2   2   2                   |
+|        post smooth iter: 4                               |
+|     smoother inner iter: 4                               |
+|              setup iter: 5                               |
+|            test vectors: 36                              |
++---------------------- depth  2 --------------------------+
+|          global lattice: 16  8   8   8                   |
+|           local lattice: 2   1   1   1                   |
+|           block lattice: 1   1   1   1                   |
+|      coarge grid solver: odd even GMRES                  |
+|              iterations: 200                             |
+|                  cycles: 10                              |
+|               tolerance: 1e-01                           |
+|                      mu: +0.004590                       |
++----------------------------------------------------------+
+|          K-cycle length: 5                               |
+|        K-cycle restarts: 2                               |
+|       K-cycle tolerance: 1e-01                           |
++----------------------------------------------------------+
+
+depth: 0, bootstrap step number 1...
+depth: 0, time spent for setting up next coarser operator: 2.089776 seconds
+depth: 1, time spent for setting up next coarser operator: 0.418717 seconds
+depth: 1, bootstrap step number 1...
+depth: 1, time spent for setting up next coarser operator: 0.139365 seconds
+depth: 0, bootstrap step number 2...
+depth: 0, time spent for setting up next coarser operator: 2.128508 seconds
+depth: 1, time spent for setting up next coarser operator: 0.161873 seconds
+depth: 1, bootstrap step number 1...
+depth: 1, time spent for setting up next coarser operator: 0.116538 seconds
+depth: 1, bootstrap step number 2...
+depth: 1, time spent for setting up next coarser operator: 0.126725 seconds
+depth: 0, bootstrap step number 3...
+depth: 0, time spent for setting up next coarser operator: 2.108475 seconds
+depth: 1, time spent for setting up next coarser operator: 0.166402 seconds
+depth: 1, bootstrap step number 1...
+depth: 1, time spent for setting up next coarser operator: 0.116622 seconds
+depth: 1, bootstrap step number 2...
+depth: 1, time spent for setting up next coarser operator: 0.138524 seconds
+depth: 1, bootstrap step number 3...
+depth: 1, time spent for setting up next coarser operator: 0.114884 seconds
+depth: 0, bootstrap step number 4...
+depth: 0, time spent for setting up next coarser operator: 2.218939 seconds
+depth: 1, time spent for setting up next coarser operator: 0.250344 seconds
+depth: 1, bootstrap step number 1...
+depth: 1, time spent for setting up next coarser operator: 0.153635 seconds
+depth: 1, bootstrap step number 2...
+depth: 1, time spent for setting up next coarser operator: 0.115474 seconds
+depth: 1, bootstrap step number 3...
+depth: 1, time spent for setting up next coarser operator: 0.116197 seconds
+depth: 1, bootstrap step number 4...
+depth: 1, time spent for setting up next coarser operator: 0.115960 seconds
+depth: 0, bootstrap step number 5...
+depth: 0, time spent for setting up next coarser operator: 2.103685 seconds
+depth: 1, time spent for setting up next coarser operator: 0.153963 seconds
+depth: 1, bootstrap step number 1...
+depth: 1, time spent for setting up next coarser operator: 0.115951 seconds
+depth: 1, bootstrap step number 2...
+depth: 1, time spent for setting up next coarser operator: 0.119200 seconds
+depth: 1, bootstrap step number 3...
+depth: 1, time spent for setting up next coarser operator: 0.120894 seconds
+depth: 1, bootstrap step number 4...
+depth: 1, time spent for setting up next coarser operator: 0.115980 seconds
+depth: 1, bootstrap step number 5...
+depth: 1, time spent for setting up next coarser operator: 0.118600 seconds
+
+performed 5 iterative setup steps
+elapsed time: 326.452286 seconds (226.047696 seconds on coarse grid)
+
+3D APE smear in 3.4452 sec
+3D APE plaquette = 0.8292254819
+Source coords (t, x, y, z) = (124, 30, 30, 27)
+Smearing the source
+        col=0, spin=0
+        col=1, spin=0
+        col=2, spin=0
+        col=0, spin=1
+        col=1, spin=1
+        col=2, spin=1
+        col=0, spin=2
+        col=1, spin=2
+        col=2, spin=2
+        col=0, spin=3
+        col=1, spin=3
+        col=2, spin=3
+Done smearing in 15.6569 sec
++----------------------------------------------------------+
+| approx. rel. res. after  1      iterations: 2.531727e-01 |
+| approx. rel. res. after  2      iterations: 5.396383e-02 |
+| approx. rel. res. after  3      iterations: 1.582437e-02 |
+| approx. rel. res. after  4      iterations: 4.129868e-03 |
+| approx. rel. res. after  5      iterations: 1.419835e-03 |
+| approx. rel. res. after  6      iterations: 3.595591e-04 |
+| approx. rel. res. after  7      iterations: 1.248399e-04 |
+| approx. rel. res. after  8      iterations: 3.143008e-05 |
+| approx. rel. res. after  9      iterations: 1.094187e-05 |
+| approx. rel. res. after  10     iterations: 2.709962e-06 |
+| approx. rel. res. after  11     iterations: 9.011883e-07 |
+| approx. rel. res. after  12     iterations: 2.183747e-07 |
+| approx. rel. res. after  13     iterations: 7.395320e-08 |
+| approx. rel. res. after  14     iterations: 1.867066e-08 |
+| approx. rel. res. after  15     iterations: 6.276674e-09 |
+| approx. rel. res. after  16     iterations: 1.605718e-09 |
+| approx. rel. res. after  17     iterations: 5.326674e-10 |
++----------------------------------------------------------+
+
++----------------------------------------------------------+
+|       FGMRES iterations: 17     coarse average: 1224.00   |
+| exact relative residual: ||r||/||b|| = 5.326674e-10      |
+| elapsed wall clock time: 14.1611  seconds                |
+|        coarse grid time: 11.9779  seconds (84.6%)        |
+|  consumed core minutes*: 9.67e+02 (solve only)           |
+|    max used mem/MPIproc: 4.36e-01 GB                     |
++----------------------------------------------------------+
+*: only correct if #MPIprocs*#threads == #CPUs
+
+ Coarse grid peformance:      7912.27 Gflop/s

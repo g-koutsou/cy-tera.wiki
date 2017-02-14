@@ -1,0 +1,46 @@
+Plaquette = 0.6036026813
+QUDA 0.8.0 (git v0.8.0-8-gb307b00)
+Found device 0: Tesla P100-PCIE-16GB
+Using device 0: Tesla P100-PCIE-16GB
+Loaded 319 sets of cached parameters from .//tunecache.tsv
+Plaquette according to QUDA = 0.6036026813
+3D APE smear in 120.409 sec
+3D APE plaquette = 0.8292375282
+Source coords (t, x, y, z) = (3, 51, 63, 46)
+Smearing the source
+        col=0, spin=0
+        col=1, spin=0
+        col=2, spin=0
+        col=0, spin=1
+        col=1, spin=1
+        col=2, spin=1
+        col=0, spin=2
+        col=1, spin=2
+        col=2, spin=2
+        col=0, spin=3
+        col=1, spin=3
+        col=2, spin=3
+Done smearing in 443.35 sec
+CG: Convergence at 17726 iterations, L2 relative residual: iterated = 4.992134e-09, true = 4.992134e-09
+Done: 17726 iter / 409.527 secs = 7218.09 Gflops, total time = 410.349 secs
+CG: Convergence at 17213 iterations, L2 relative residual: iterated = 4.994744e-09, true = 4.994744e-09
+Done: 17213 iter / 396.815 secs = 7233.82 Gflops, total time = 397.401 secs
+CG: Convergence at 16848 iterations, L2 relative residual: iterated = 4.972139e-09, true = 4.972139e-09
+Done: 16848 iter / 387.16 secs = 7257.06 Gflops, total time = 387.746 secs
+CG: Convergence at 17314 iterations, L2 relative residual: iterated = 4.988343e-09, true = 4.988343e-09
+Done: 17314 iter / 396.341 secs = 7284.94 Gflops, total time = 396.931 secs
+CG: Convergence at 17057 iterations, L2 relative residual: iterated = 4.982463e-09, true = 4.982463e-09
+Done: 17057 iter / 389.453 secs = 7303.8 Gflops, total time = 390.038 secs
+CG: Convergence at 17707 iterations, L2 relative residual: iterated = 4.988028e-09, true = 4.988028e-09
+Done: 17707 iter / 405.151 secs = 7288.24 Gflops, total time = 405.733 secs
+CG: Convergence at 16715 iterations, L2 relative residual: iterated = 4.975260e-09, true = 4.975260e-09
+Done: 16715 iter / 382.911 secs = 7279.69 Gflops, total time = 383.499 secs
+CG: Convergence at 17244 iterations, L2 relative residual: iterated = 4.980741e-09, true = 4.980741e-09
+Done: 17244 iter / 395.183 secs = 7276.78 Gflops, total time = 395.768 secs
+CG: Convergence at 16637 iterations, L2 relative residual: iterated = 4.967695e-09, true = 4.967695e-09
+Done: 16637 iter / 380.828 secs = 7285.36 Gflops, total time = 381.415 secs
+CG: Convergence at 16644 iterations, L2 relative residual: iterated = 4.951932e-09, true = 4.951932e-09
+Done: 16644 iter / 380.308 secs = 7298.4 Gflops, total time = 380.889 secs
+CG: Convergence at 16936 iterations, L2 relative residual: iterated = 4.980176e-09, true = 4.980176e-09
+Done: 16936 iter / 387.035 secs = 7297.3 Gflops, total time = 387.622 secs
+CG: Convergence at 16782 iterations, L2 relative residual: iterated = 4.966762e-09, true = 4.966762e-09
