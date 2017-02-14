@@ -1,4 +1,130 @@
 # Instructions for benchmark report
 
-Tenders should supply a benchmark report for every system
-configuration proposed. Instructions are provided for both [CPU](../cpus) and [GPU](../gpus) systems in this wiki.
+These are instructions on how to prepare the benchmark report for
+CyI/CaSToRC/CoPACoc/2017.
+
+The main benchmark program is the same for all architectures,
+providing interfaces to two solver libraries:
+
+* [`DDalphaAMG`][mg] for CPUs and Intel Xeon Phi
+
+* [`QUDA`][quda] for NVIDIA GPUs
+
+#### Dependencies and order of build:
+1. Build the [c-lime][lime], [Mini-XML][mxml], and [HDF5][hdf5]
+   libraries, which are dependencies. The first two are fairly
+   straight forward. The latter needs to be compiled with parallel
+   (MPI) support.
+
+1. Build [`QuaHoG`][qhg]. You should only need to adapt one of the
+   `Makefile.in.*` files and copy it to `Makefile.in` so that it can
+   be included by the main make file. A generic example is provided in
+   `Makefile.in.EXAMPLE` and other examples specific to other systems
+   are provided. [`QuaHoG`][qhg] depends on [`c-lime`][lime],
+   [`HDF5`][hdf5] and [`Mini-XML`][mxml].
+
+1. Build the solver libraries:
+	* For CPUs or Intel Xeon Phi Build [`DDalphaAMG`][mg]. Instructions
+      are in the `README`. [`DDalphaAMG`][mg] requires
+	  [`c-lime`][lime]. It also uses SSE intrinsics, which can be
+	  turned off by omitting the `-DSSE` flag.
+
+	* For NVIDIA GPUs, checkout branch [`release/0.8.x`][0.8] of
+      [`QUDA`][quda]. Use the
+      [instructions for compiling with CMake](https://github.com/lattice/quda/wiki/Building-QUDA-with-cmake). Important
+      CMake configuration parameters to include are:
+		- `CMAKE_BUILD_TYPE`, set to `RELEASE`
+		- `QUDA_GPU_ARCH`, set to `sm_60` for Pascal GPUs
+		- `QUDA_DIRAC_TWISTED_CLOVER`, set to `ON`
+		- `QUDA_MPI`, set to `ON`
+
+1. Build [`hadstruct-progs`][main].
+	* For CPUs or Intel Xeon Phi, checkout the [`bench`][hs-bench] branch.
+
+	* For GPUs, checkout the [`quda`][hs-quda] branch.
+
+	Adjust the `Makefile` to point to the locations of the
+    dependencies that have been built in the previous
+    steps. Successful compilation will result in the binary `main`.
+
+#### Running the benchmarks
+
+The program to run is `main`, the result of the last step. The single
+input data-set is the gauge-field configuration, which we make available on
+Dropbox:
+
+[`https://www.dropbox.com/sh/qtnfzecxchbwc1t/AADDYCuMNAJr3LfpcpATGfsja`](https://www.dropbox.com/sh/qtnfzecxchbwc1t/AADDYCuMNAJr3LfpcpATGfsja)
+
+The problem size is fixed to `L`=64, `T`=128, i.e. 64 grid-points in
+the x, y and z dimensions and 128 grid-points in time. The `main`
+program takes as command line argument an xml file which includes
+run-time parameters. Use the one provided in `tests/run.ini.xml`.  The
+entries in `tests/run.ini.xml` that should be modified are:
+
+* The location of the configuration file downloaded from Dropbox,
+  which should be entered between the `</config>` tags.
+
+* The directory where the output data will be written, which should be
+  entered between the `</corrs-dir>` and `</props-dir>` tags.
+
+* The number of processes, which should be entered between the
+  `</procs>` tags. These are four numbers, with order `pt`, `px`, `py`
+  and `pz`, and they should divide the respective dimension of the
+  global problem size, i.e. `L%px==0`, `L%py==0`, `L%pz==0`, and
+  `T%pt==0` must all be satisfied. The total number of MPI ranks must
+  be `px*py*pz*pt`. When using QUDA and GPUs, only one MPI rank per
+  GPU can be used.
+
+#### Reporting requirements
+
+The benchmark __must__ be run on the __whole system__. Tenderers
+__must__ make available:
+
+* The output of the run, i.e. a file containing the output to
+  `stdout`. We include an example from a run on
+  [GPUs using QUDA][gpu-log] and on
+  [CPUs using DDalphaAMG][cpu-log]. From this output we will determine
+  the computational performance of the system based on the Gflops
+  reported, as well as the I/O to storage achieved based on the write
+  speed reported at the end.
+
+  __Note for GPU runs__: when running the GPU code, make sure to set
+  the environment variable `QUDA_RESOURCE_PATH` and run the benchmark
+  __at least twice__ without changing `px`,`py`,`pz`,`pt`. During the
+  first run of any combination of parameters, QUDA will sweep multiple
+  set-ups (e.g. CUDA threads per block) to find the optimal,
+  potentially affecting the timing and therefore performance
+  reported. After the first run ends successfully, the result of the
+  optimization will be saved to a file in
+  `QUDA_RESOURCE_PATH`. Subsequent runs will use this file giving
+  faster time-to-solution.
+
+* Access to the two files created in the `</corrs-dir>` directory as
+  specified in `run.ini.xml`. The two files will have file names: 
+
+	- `nucleons_sx51sy63sz46st003_gN90a0p2_aN50a0p5.h5`
+	- `mesons_sx51sy63sz46st003_gN90a0p2_aN50a0p5.h5`
+
+  These files will be used to determine the correctness of the run. Up
+  to the solver tolerance, they should reproduce the numbers in the
+  files to which we link to here:
+
+[`nucleons_sx51sy63sz46st003_gN90a0p2_aN50a0p5.h5`][nucleons]
+
+[`mesons_sx51sy63sz46st003_gN90a0p2_aN50a0p5.h5`][mesons]
+
+
+[mg]: http://github.com/sbacchio/DDalphaAMG
+[qhg]: http://github.com/g-koutsou/QuaHoG
+[quda]: https://github.com/lattice/quda
+[main]: http://github.com/g-koutsou/hadstruct-progs
+[lime]: http://github.com/usqcd-software/c-lime
+[mxml]: https://github.com/sharpee/mxml
+[HDF5]: https://www.hdfgroup.org/
+[0.8]: https://github.com/lattice/quda/tree/release/0.8.x
+[hs-bench]: https://github.com/g-koutsou/hadstruct-progs/tree/bench
+[hs-quda]: https://github.com/g-koutsou/hadstruct-progs/tree/quda
+[nucleons]: https://
+[mesons]: https://
+[gpu-log]: ../gpu-log.txt
+[cpu-log]: ../cpu-log.txt
