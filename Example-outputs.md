@@ -1,4 +1,3 @@
-# Example outputs
 ## Example output of GPU code
 
 [gpu-log.txt](./gpu-log.txt)
