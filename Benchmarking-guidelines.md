@@ -80,38 +80,36 @@ entries in `tests/run.ini.xml` that should be modified are:
 The benchmark __must__ be run on the __whole system__. Tenderers
 __must__ make available:
 
-* The output of the run, i.e. a file containing the output to
+1. The output of the run, i.e. a file containing the output to
   `stdout`. We include an example from a run on
   [GPUs using QUDA][gpu-log] and on
   [CPUs using DDalphaAMG][cpu-log]. From this output we will determine
   the computational performance of the system based on the Gflops
   reported, as well as the I/O to storage achieved based on the write
-  speed reported at the end.
+  speed reported at the end.  
+  
+    __Note for GPU runs__: when running the GPU code, make sure to set
+   the environment variable `QUDA_RESOURCE_PATH` and run the benchmark
+   __at least twice__ without changing `px`,`py`,`pz`,`pt`. During the
+   first run of any combination of parameters, QUDA will sweep
+   multiple set-ups (e.g. CUDA threads per block) to find the optimal,
+   potentially affecting the timing and therefore performance
+   reported. After the first run ends successfully, the result of the
+   optimization will be saved to a file in
+   `QUDA_RESOURCE_PATH`. Subsequent runs will use this file giving
+   faster time-to-solution.
 
-  __Note for GPU runs__: when running the GPU code, make sure to set
-  the environment variable `QUDA_RESOURCE_PATH` and run the benchmark
-  __at least twice__ without changing `px`,`py`,`pz`,`pt`. During the
-  first run of any combination of parameters, QUDA will sweep multiple
-  set-ups (e.g. CUDA threads per block) to find the optimal,
-  potentially affecting the timing and therefore performance
-  reported. After the first run ends successfully, the result of the
-  optimization will be saved to a file in
-  `QUDA_RESOURCE_PATH`. Subsequent runs will use this file giving
-  faster time-to-solution.
+1. Access to the two files created in the `</corrs-dir>` directory as specified in `run.ini.xml`. The two files will have file names:  
 
-* Access to the two files created in the `</corrs-dir>` directory as
-  specified in `run.ini.xml`. The two files will have file names: 
+    - `nucleons_sx51sy63sz46st003_gN90a0p2_aN50a0p5.h5`  
+    - `mesons_sx51sy63sz46st003_gN90a0p2_aN50a0p5.h5`  
 
-	- `nucleons_sx51sy63sz46st003_gN90a0p2_aN50a0p5.h5`
-	- `mesons_sx51sy63sz46st003_gN90a0p2_aN50a0p5.h5`
+    These files will be used to determine the correctness of the run. Up
+    to the solver tolerance, they should reproduce the numbers in the
+    files to which we link to here:
 
-  These files will be used to determine the correctness of the run. Up
-  to the solver tolerance, they should reproduce the numbers in the
-  files to which we link to here:
-
-[`nucleons_sx51sy63sz46st003_gN90a0p2_aN50a0p5.h5`][nucleons]
-
-[`mesons_sx51sy63sz46st003_gN90a0p2_aN50a0p5.h5`][mesons]
+    - [`nucleons_sx51sy63sz46st003_gN90a0p2_aN50a0p5.h5`][nucleons]
+    - [`mesons_sx51sy63sz46st003_gN90a0p2_aN50a0p5.h5`][mesons]
 
 
 [mg]: http://github.com/sbacchio/DDalphaAMG
