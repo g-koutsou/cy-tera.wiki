@@ -1,15 +1,15 @@
-Plaquette = 0.6036100388
+Plaquette = 0.6036026813
 BASIS4: tmLQCD basis
-antiperiodic in time boundary conditions
+antiperiodic in time boundary conditions 
 Configuration stored...
-average plaquette: 0.6036100388434
+average plaquette: 0.6036026812631
 initial definition --- depth: 0
-depth: 0, time spent for setting up next coarser operator: 2.119307 seconds
+depth: 0, time spent for setting up next coarser operator: 2.129596 seconds
 initial definition --- depth: 1
-depth: 1, time spent for setting up next coarser operator: 0.137201 seconds
+depth: 1, time spent for setting up next coarser operator: 0.141464 seconds
 
 initial coarse grid correction is defined
-elapsed time: 8.444782 seconds
+elapsed time: 9.602814 seconds
 
 +----------------------------------------------------------+
 | 3-level method                                           |
@@ -55,99 +55,859 @@ elapsed time: 8.444782 seconds
 +----------------------------------------------------------+
 
 depth: 0, bootstrap step number 1...
-depth: 0, time spent for setting up next coarser operator: 2.089776 seconds
-depth: 1, time spent for setting up next coarser operator: 0.418717 seconds
+depth: 0, time spent for setting up next coarser operator: 2.088647 seconds
+depth: 1, time spent for setting up next coarser operator: 0.424203 seconds
 depth: 1, bootstrap step number 1...
-depth: 1, time spent for setting up next coarser operator: 0.139365 seconds
+depth: 1, time spent for setting up next coarser operator: 0.135721 seconds
 depth: 0, bootstrap step number 2...
-depth: 0, time spent for setting up next coarser operator: 2.128508 seconds
-depth: 1, time spent for setting up next coarser operator: 0.161873 seconds
+depth: 0, time spent for setting up next coarser operator: 2.130089 seconds
+depth: 1, time spent for setting up next coarser operator: 0.137350 seconds
 depth: 1, bootstrap step number 1...
-depth: 1, time spent for setting up next coarser operator: 0.116538 seconds
+depth: 1, time spent for setting up next coarser operator: 0.134704 seconds
 depth: 1, bootstrap step number 2...
-depth: 1, time spent for setting up next coarser operator: 0.126725 seconds
+depth: 1, time spent for setting up next coarser operator: 0.136412 seconds
 depth: 0, bootstrap step number 3...
-depth: 0, time spent for setting up next coarser operator: 2.108475 seconds
-depth: 1, time spent for setting up next coarser operator: 0.166402 seconds
+depth: 0, time spent for setting up next coarser operator: 2.134421 seconds
+depth: 1, time spent for setting up next coarser operator: 0.135390 seconds
 depth: 1, bootstrap step number 1...
-depth: 1, time spent for setting up next coarser operator: 0.116622 seconds
+depth: 1, time spent for setting up next coarser operator: 0.136254 seconds
 depth: 1, bootstrap step number 2...
-depth: 1, time spent for setting up next coarser operator: 0.138524 seconds
+depth: 1, time spent for setting up next coarser operator: 0.144301 seconds
 depth: 1, bootstrap step number 3...
-depth: 1, time spent for setting up next coarser operator: 0.114884 seconds
+depth: 1, time spent for setting up next coarser operator: 0.135739 seconds
 depth: 0, bootstrap step number 4...
-depth: 0, time spent for setting up next coarser operator: 2.218939 seconds
-depth: 1, time spent for setting up next coarser operator: 0.250344 seconds
+depth: 0, time spent for setting up next coarser operator: 2.094422 seconds
+depth: 1, time spent for setting up next coarser operator: 0.252016 seconds
 depth: 1, bootstrap step number 1...
-depth: 1, time spent for setting up next coarser operator: 0.153635 seconds
+depth: 1, time spent for setting up next coarser operator: 0.162558 seconds
 depth: 1, bootstrap step number 2...
-depth: 1, time spent for setting up next coarser operator: 0.115474 seconds
+depth: 1, time spent for setting up next coarser operator: 0.135130 seconds
 depth: 1, bootstrap step number 3...
-depth: 1, time spent for setting up next coarser operator: 0.116197 seconds
+depth: 1, time spent for setting up next coarser operator: 0.135446 seconds
 depth: 1, bootstrap step number 4...
-depth: 1, time spent for setting up next coarser operator: 0.115960 seconds
+depth: 1, time spent for setting up next coarser operator: 0.153295 seconds
 depth: 0, bootstrap step number 5...
-depth: 0, time spent for setting up next coarser operator: 2.103685 seconds
-depth: 1, time spent for setting up next coarser operator: 0.153963 seconds
+depth: 0, time spent for setting up next coarser operator: 2.070268 seconds
+depth: 1, time spent for setting up next coarser operator: 0.482365 seconds
 depth: 1, bootstrap step number 1...
-depth: 1, time spent for setting up next coarser operator: 0.115951 seconds
+depth: 1, time spent for setting up next coarser operator: 0.153816 seconds
 depth: 1, bootstrap step number 2...
-depth: 1, time spent for setting up next coarser operator: 0.119200 seconds
+depth: 1, time spent for setting up next coarser operator: 0.148303 seconds
 depth: 1, bootstrap step number 3...
-depth: 1, time spent for setting up next coarser operator: 0.120894 seconds
+depth: 1, time spent for setting up next coarser operator: 0.135528 seconds
 depth: 1, bootstrap step number 4...
-depth: 1, time spent for setting up next coarser operator: 0.115980 seconds
+depth: 1, time spent for setting up next coarser operator: 0.134961 seconds
 depth: 1, bootstrap step number 5...
-depth: 1, time spent for setting up next coarser operator: 0.118600 seconds
+depth: 1, time spent for setting up next coarser operator: 0.135991 seconds
 
 performed 5 iterative setup steps
-elapsed time: 326.452286 seconds (226.047696 seconds on coarse grid)
+elapsed time: 404.345013 seconds (286.213368 seconds on coarse grid)
 
-3D APE smear in 3.4452 sec
-3D APE plaquette = 0.8292254819
-Source coords (t, x, y, z) = (124, 30, 30, 27)
+3D APE smear in 3.59278 sec
+3D APE plaquette = 0.8292375282
+Source coords (t, x, y, z) = (3, 51, 63, 46)
 Smearing the source
-        col=0, spin=0
-        col=1, spin=0
-        col=2, spin=0
-        col=0, spin=1
-        col=1, spin=1
-        col=2, spin=1
-        col=0, spin=2
-        col=1, spin=2
-        col=2, spin=2
-        col=0, spin=3
-        col=1, spin=3
-        col=2, spin=3
-Done smearing in 15.6569 sec
+	col=0, spin=0
+	col=1, spin=0
+	col=2, spin=0
+	col=0, spin=1
+	col=1, spin=1
+	col=2, spin=1
+	col=0, spin=2
+	col=1, spin=2
+	col=2, spin=2
+	col=0, spin=3
+	col=1, spin=3
+	col=2, spin=3
+Done smearing in 17.147 sec
 +----------------------------------------------------------+
-| approx. rel. res. after  1      iterations: 2.531727e-01 |
-| approx. rel. res. after  2      iterations: 5.396383e-02 |
-| approx. rel. res. after  3      iterations: 1.582437e-02 |
-| approx. rel. res. after  4      iterations: 4.129868e-03 |
-| approx. rel. res. after  5      iterations: 1.419835e-03 |
-| approx. rel. res. after  6      iterations: 3.595591e-04 |
-| approx. rel. res. after  7      iterations: 1.248399e-04 |
-| approx. rel. res. after  8      iterations: 3.143008e-05 |
-| approx. rel. res. after  9      iterations: 1.094187e-05 |
-| approx. rel. res. after  10     iterations: 2.709962e-06 |
-| approx. rel. res. after  11     iterations: 9.011883e-07 |
-| approx. rel. res. after  12     iterations: 2.183747e-07 |
-| approx. rel. res. after  13     iterations: 7.395320e-08 |
-| approx. rel. res. after  14     iterations: 1.867066e-08 |
-| approx. rel. res. after  15     iterations: 6.276674e-09 |
-| approx. rel. res. after  16     iterations: 1.605718e-09 |
-| approx. rel. res. after  17     iterations: 5.326674e-10 |
+| approx. rel. res. after  1      iterations: 2.615060e-01 |
+| approx. rel. res. after  2      iterations: 5.718341e-02 |
+| approx. rel. res. after  3      iterations: 1.917706e-02 |
+| approx. rel. res. after  4      iterations: 5.430999e-03 |
+| approx. rel. res. after  5      iterations: 1.377812e-03 |
+| approx. rel. res. after  6      iterations: 4.862164e-04 |
+| approx. rel. res. after  7      iterations: 1.231209e-04 |
+| approx. rel. res. after  8      iterations: 4.182082e-05 |
+| approx. rel. res. after  9      iterations: 1.082757e-05 |
+| approx. rel. res. after  10     iterations: 3.809979e-06 |
+| approx. rel. res. after  11     iterations: 9.528963e-07 |
+| approx. rel. res. after  12     iterations: 3.354463e-07 |
+| approx. rel. res. after  13     iterations: 8.508264e-08 |
+| approx. rel. res. after  14     iterations: 2.961769e-08 |
+| approx. rel. res. after  15     iterations: 7.489035e-09 |
+| approx. rel. res. after  16     iterations: 2.631037e-09 |
 +----------------------------------------------------------+
 
 +----------------------------------------------------------+
-|       FGMRES iterations: 17     coarse average: 1224.00   |
-| exact relative residual: ||r||/||b|| = 5.326674e-10      |
-| elapsed wall clock time: 14.1611  seconds                |
-|        coarse grid time: 11.9779  seconds (84.6%)        |
-|  consumed core minutes*: 9.67e+02 (solve only)           |
+|       FGMRES iterations: 16     coarse average: 1459.44   |
+| exact relative residual: ||r||/||b|| = 2.631037e-09      |
+| elapsed wall clock time: 16.2160  seconds                |
+|        coarse grid time: 14.0911  seconds (86.9%)        |
+|  consumed core minutes*: 1.11e+03 (solve only)           |
 |    max used mem/MPIproc: 4.36e-01 GB                     |
 +----------------------------------------------------------+
 *: only correct if #MPIprocs*#threads == #CPUs
 
- Coarse grid peformance:      7912.27 Gflop/s
+ Coarse grid peformance:      7547.69 Gflop/s
+
+
++----------------------------------------------------------+
+| approx. rel. res. after  1      iterations: 2.428102e-01 |
+| approx. rel. res. after  2      iterations: 5.244227e-02 |
+| approx. rel. res. after  3      iterations: 1.671700e-02 |
+| approx. rel. res. after  4      iterations: 4.773491e-03 |
+| approx. rel. res. after  5      iterations: 1.273029e-03 |
+| approx. rel. res. after  6      iterations: 3.498270e-04 |
+| approx. rel. res. after  7      iterations: 8.956644e-05 |
+| approx. rel. res. after  8      iterations: 3.011123e-05 |
+| approx. rel. res. after  9      iterations: 7.648610e-06 |
+| approx. rel. res. after  10     iterations: 2.674438e-06 |
+| approx. rel. res. after  11     iterations: 6.627875e-07 |
+| approx. rel. res. after  12     iterations: 2.308530e-07 |
+| approx. rel. res. after  13     iterations: 5.802025e-08 |
+| approx. rel. res. after  14     iterations: 2.025100e-08 |
+| approx. rel. res. after  15     iterations: 5.168817e-09 |
+| approx. rel. res. after  16     iterations: 1.771107e-09 |
++----------------------------------------------------------+
+
++----------------------------------------------------------+
+|       FGMRES iterations: 16     coarse average: 1470.69   |
+| exact relative residual: ||r||/||b|| = 1.771107e-09      |
+| elapsed wall clock time: 16.0026  seconds                |
+|        coarse grid time: 13.8879  seconds (86.8%)        |
+|  consumed core minutes*: 1.09e+03 (solve only)           |
+|    max used mem/MPIproc: 4.36e-01 GB                     |
++----------------------------------------------------------+
+*: only correct if #MPIprocs*#threads == #CPUs
+
+ Coarse grid peformance:      7717.16 Gflop/s
+
+
++----------------------------------------------------------+
+| approx. rel. res. after  1      iterations: 2.561269e-01 |
+| approx. rel. res. after  2      iterations: 5.441309e-02 |
+| approx. rel. res. after  3      iterations: 1.660918e-02 |
+| approx. rel. res. after  4      iterations: 4.750331e-03 |
+| approx. rel. res. after  5      iterations: 1.211483e-03 |
+| approx. rel. res. after  6      iterations: 4.255323e-04 |
+| approx. rel. res. after  7      iterations: 1.095419e-04 |
+| approx. rel. res. after  8      iterations: 3.698424e-05 |
+| approx. rel. res. after  9      iterations: 9.386901e-06 |
+| approx. rel. res. after  10     iterations: 3.298623e-06 |
+| approx. rel. res. after  11     iterations: 8.174090e-07 |
+| approx. rel. res. after  12     iterations: 2.841513e-07 |
+| approx. rel. res. after  13     iterations: 7.172837e-08 |
+| approx. rel. res. after  14     iterations: 2.489553e-08 |
+| approx. rel. res. after  15     iterations: 6.379057e-09 |
+| approx. rel. res. after  16     iterations: 2.237471e-09 |
++----------------------------------------------------------+
+
++----------------------------------------------------------+
+|       FGMRES iterations: 16     coarse average: 1430.25   |
+| exact relative residual: ||r||/||b|| = 2.237471e-09      |
+| elapsed wall clock time: 15.6981  seconds                |
+|        coarse grid time: 13.5934  seconds (86.6%)        |
+|  consumed core minutes*: 1.07e+03 (solve only)           |
+|    max used mem/MPIproc: 4.36e-01 GB                     |
++----------------------------------------------------------+
+*: only correct if #MPIprocs*#threads == #CPUs
+
+ Coarse grid peformance:      7667.55 Gflop/s
+
+
++----------------------------------------------------------+
+| approx. rel. res. after  1      iterations: 2.531563e-01 |
+| approx. rel. res. after  2      iterations: 5.170283e-02 |
+| approx. rel. res. after  3      iterations: 1.610544e-02 |
+| approx. rel. res. after  4      iterations: 4.603727e-03 |
+| approx. rel. res. after  5      iterations: 1.175261e-03 |
+| approx. rel. res. after  6      iterations: 4.152685e-04 |
+| approx. rel. res. after  7      iterations: 1.072100e-04 |
+| approx. rel. res. after  8      iterations: 3.594628e-05 |
+| approx. rel. res. after  9      iterations: 9.269976e-06 |
+| approx. rel. res. after  10     iterations: 3.165039e-06 |
+| approx. rel. res. after  11     iterations: 7.831047e-07 |
+| approx. rel. res. after  12     iterations: 2.714156e-07 |
+| approx. rel. res. after  13     iterations: 6.889222e-08 |
+| approx. rel. res. after  14     iterations: 2.404396e-08 |
+| approx. rel. res. after  15     iterations: 6.082013e-09 |
+| approx. rel. res. after  16     iterations: 2.093287e-09 |
++----------------------------------------------------------+
+
++----------------------------------------------------------+
+|       FGMRES iterations: 16     coarse average: 1450.62   |
+| exact relative residual: ||r||/||b|| = 2.093287e-09      |
+| elapsed wall clock time: 15.9801  seconds                |
+|        coarse grid time: 13.8729  seconds (86.8%)        |
+|  consumed core minutes*: 1.09e+03 (solve only)           |
+|    max used mem/MPIproc: 4.36e-01 GB                     |
++----------------------------------------------------------+
+*: only correct if #MPIprocs*#threads == #CPUs
+
+ Coarse grid peformance:      7620.10 Gflop/s
+
+
++----------------------------------------------------------+
+| approx. rel. res. after  1      iterations: 2.532672e-01 |
+| approx. rel. res. after  2      iterations: 5.469764e-02 |
+| approx. rel. res. after  3      iterations: 1.679485e-02 |
+| approx. rel. res. after  4      iterations: 4.702925e-03 |
+| approx. rel. res. after  5      iterations: 1.189589e-03 |
+| approx. rel. res. after  6      iterations: 4.163767e-04 |
+| approx. rel. res. after  7      iterations: 1.075796e-04 |
+| approx. rel. res. after  8      iterations: 3.692460e-05 |
+| approx. rel. res. after  9      iterations: 1.004514e-05 |
+| approx. rel. res. after  10     iterations: 2.821101e-06 |
+| approx. rel. res. after  11     iterations: 7.046131e-07 |
+| approx. rel. res. after  12     iterations: 2.429854e-07 |
+| approx. rel. res. after  13     iterations: 6.129328e-08 |
+| approx. rel. res. after  14     iterations: 2.158000e-08 |
+| approx. rel. res. after  15     iterations: 5.254649e-09 |
+| approx. rel. res. after  16     iterations: 1.752223e-09 |
++----------------------------------------------------------+
+
++----------------------------------------------------------+
+|       FGMRES iterations: 16     coarse average: 1432.00   |
+| exact relative residual: ||r||/||b|| = 1.752223e-09      |
+| elapsed wall clock time: 15.4502  seconds                |
+|        coarse grid time: 13.3605  seconds (86.5%)        |
+|  consumed core minutes*: 1.05e+03 (solve only)           |
+|    max used mem/MPIproc: 4.36e-01 GB                     |
++----------------------------------------------------------+
+*: only correct if #MPIprocs*#threads == #CPUs
+
+ Coarse grid peformance:      7810.74 Gflop/s
+
+
++----------------------------------------------------------+
+| approx. rel. res. after  1      iterations: 2.578713e-01 |
+| approx. rel. res. after  2      iterations: 5.674607e-02 |
+| approx. rel. res. after  3      iterations: 1.653510e-02 |
+| approx. rel. res. after  4      iterations: 4.373640e-03 |
+| approx. rel. res. after  5      iterations: 1.458083e-03 |
+| approx. rel. res. after  6      iterations: 3.773124e-04 |
+| approx. rel. res. after  7      iterations: 1.294194e-04 |
+| approx. rel. res. after  8      iterations: 3.252172e-05 |
+| approx. rel. res. after  9      iterations: 1.105995e-05 |
+| approx. rel. res. after  10     iterations: 2.800548e-06 |
+| approx. rel. res. after  11     iterations: 9.662363e-07 |
+| approx. rel. res. after  12     iterations: 2.502681e-07 |
+| approx. rel. res. after  13     iterations: 8.720787e-08 |
+| approx. rel. res. after  14     iterations: 2.206458e-08 |
+| approx. rel. res. after  15     iterations: 7.706921e-09 |
+| approx. rel. res. after  16     iterations: 1.961246e-09 |
++----------------------------------------------------------+
+
++----------------------------------------------------------+
+|       FGMRES iterations: 16     coarse average: 1455.50   |
+| exact relative residual: ||r||/||b|| = 1.961246e-09      |
+| elapsed wall clock time: 15.7707  seconds                |
+|        coarse grid time: 13.6778  seconds (86.7%)        |
+|  consumed core minutes*: 1.08e+03 (solve only)           |
+|    max used mem/MPIproc: 4.36e-01 GB                     |
++----------------------------------------------------------+
+*: only correct if #MPIprocs*#threads == #CPUs
+
+ Coarse grid peformance:      7754.75 Gflop/s
+
+
++----------------------------------------------------------+
+| approx. rel. res. after  1      iterations: 2.569226e-01 |
+| approx. rel. res. after  2      iterations: 5.357875e-02 |
+| approx. rel. res. after  3      iterations: 1.509812e-02 |
+| approx. rel. res. after  4      iterations: 4.185142e-03 |
+| approx. rel. res. after  5      iterations: 1.060043e-03 |
+| approx. rel. res. after  6      iterations: 3.687635e-04 |
+| approx. rel. res. after  7      iterations: 9.339578e-05 |
+| approx. rel. res. after  8      iterations: 3.217980e-05 |
+| approx. rel. res. after  9      iterations: 8.099378e-06 |
+| approx. rel. res. after  10     iterations: 2.771555e-06 |
+| approx. rel. res. after  11     iterations: 6.962831e-07 |
+| approx. rel. res. after  12     iterations: 2.369804e-07 |
+| approx. rel. res. after  13     iterations: 6.098417e-08 |
+| approx. rel. res. after  14     iterations: 2.157343e-08 |
+| approx. rel. res. after  15     iterations: 5.636995e-09 |
+| approx. rel. res. after  16     iterations: 2.014099e-09 |
++----------------------------------------------------------+
+
++----------------------------------------------------------+
+|       FGMRES iterations: 16     coarse average: 1409.56   |
+| exact relative residual: ||r||/||b|| = 2.014099e-09      |
+| elapsed wall clock time: 15.3546  seconds                |
+|        coarse grid time: 13.2650  seconds (86.4%)        |
+|  consumed core minutes*: 1.05e+03 (solve only)           |
+|    max used mem/MPIproc: 4.36e-01 GB                     |
++----------------------------------------------------------+
+*: only correct if #MPIprocs*#threads == #CPUs
+
+ Coarse grid peformance:      7743.70 Gflop/s
+
+
++----------------------------------------------------------+
+| approx. rel. res. after  1      iterations: 2.680622e-01 |
+| approx. rel. res. after  2      iterations: 5.561495e-02 |
+| approx. rel. res. after  3      iterations: 1.643134e-02 |
+| approx. rel. res. after  4      iterations: 4.284230e-03 |
+| approx. rel. res. after  5      iterations: 1.443350e-03 |
+| approx. rel. res. after  6      iterations: 3.799026e-04 |
+| approx. rel. res. after  7      iterations: 1.345822e-04 |
+| approx. rel. res. after  8      iterations: 3.467251e-05 |
+| approx. rel. res. after  9      iterations: 1.202675e-05 |
+| approx. rel. res. after  10     iterations: 2.996420e-06 |
+| approx. rel. res. after  11     iterations: 1.045642e-06 |
+| approx. rel. res. after  12     iterations: 2.683395e-07 |
+| approx. rel. res. after  13     iterations: 9.365813e-08 |
+| approx. rel. res. after  14     iterations: 2.427169e-08 |
+| approx. rel. res. after  15     iterations: 8.632979e-09 |
+| approx. rel. res. after  16     iterations: 2.208155e-09 |
++----------------------------------------------------------+
+
++----------------------------------------------------------+
+|       FGMRES iterations: 16     coarse average: 1427.56   |
+| exact relative residual: ||r||/||b|| = 2.208155e-09      |
+| elapsed wall clock time: 15.7393  seconds                |
+|        coarse grid time: 13.6301  seconds (86.6%)        |
+|  consumed core minutes*: 1.07e+03 (solve only)           |
+|    max used mem/MPIproc: 4.36e-01 GB                     |
++----------------------------------------------------------+
+*: only correct if #MPIprocs*#threads == #CPUs
+
+ Coarse grid peformance:      7632.54 Gflop/s
+
+
++----------------------------------------------------------+
+| approx. rel. res. after  1      iterations: 2.530864e-01 |
+| approx. rel. res. after  2      iterations: 5.332589e-02 |
+| approx. rel. res. after  3      iterations: 1.480286e-02 |
+| approx. rel. res. after  4      iterations: 4.041554e-03 |
+| approx. rel. res. after  5      iterations: 1.034000e-03 |
+| approx. rel. res. after  6      iterations: 3.696035e-04 |
+| approx. rel. res. after  7      iterations: 9.456346e-05 |
+| approx. rel. res. after  8      iterations: 3.294627e-05 |
+| approx. rel. res. after  9      iterations: 8.304898e-06 |
+| approx. rel. res. after  10     iterations: 2.840427e-06 |
+| approx. rel. res. after  11     iterations: 7.319199e-07 |
+| approx. rel. res. after  12     iterations: 2.512731e-07 |
+| approx. rel. res. after  13     iterations: 6.456720e-08 |
+| approx. rel. res. after  14     iterations: 2.204203e-08 |
+| approx. rel. res. after  15     iterations: 5.754283e-09 |
+| approx. rel. res. after  16     iterations: 1.973943e-09 |
++----------------------------------------------------------+
+
++----------------------------------------------------------+
+|       FGMRES iterations: 16     coarse average: 1415.75   |
+| exact relative residual: ||r||/||b|| = 1.973943e-09      |
+| elapsed wall clock time: 15.6499  seconds                |
+|        coarse grid time: 13.5382  seconds (86.5%)        |
+|  consumed core minutes*: 1.07e+03 (solve only)           |
+|    max used mem/MPIproc: 4.36e-01 GB                     |
++----------------------------------------------------------+
+*: only correct if #MPIprocs*#threads == #CPUs
+
+ Coarse grid peformance:      7620.75 Gflop/s
+
+
++----------------------------------------------------------+
+| approx. rel. res. after  1      iterations: 2.492652e-01 |
+| approx. rel. res. after  2      iterations: 5.158381e-02 |
+| approx. rel. res. after  3      iterations: 1.508500e-02 |
+| approx. rel. res. after  4      iterations: 4.131960e-03 |
+| approx. rel. res. after  5      iterations: 1.058181e-03 |
+| approx. rel. res. after  6      iterations: 3.609520e-04 |
+| approx. rel. res. after  7      iterations: 9.062646e-05 |
+| approx. rel. res. after  8      iterations: 3.116906e-05 |
+| approx. rel. res. after  9      iterations: 7.840019e-06 |
+| approx. rel. res. after  10     iterations: 2.649341e-06 |
+| approx. rel. res. after  11     iterations: 6.687563e-07 |
+| approx. rel. res. after  12     iterations: 2.293484e-07 |
+| approx. rel. res. after  13     iterations: 5.769430e-08 |
+| approx. rel. res. after  14     iterations: 2.044189e-08 |
+| approx. rel. res. after  15     iterations: 5.297577e-09 |
+| approx. rel. res. after  16     iterations: 1.886448e-09 |
++----------------------------------------------------------+
+
++----------------------------------------------------------+
+|       FGMRES iterations: 16     coarse average: 1417.56   |
+| exact relative residual: ||r||/||b|| = 1.886448e-09      |
+| elapsed wall clock time: 15.4703  seconds                |
+|        coarse grid time: 13.3419  seconds (86.2%)        |
+|  consumed core minutes*: 1.06e+03 (solve only)           |
+|    max used mem/MPIproc: 4.36e-01 GB                     |
++----------------------------------------------------------+
+*: only correct if #MPIprocs*#threads == #CPUs
+
+ Coarse grid peformance:      7742.77 Gflop/s
+
+
++----------------------------------------------------------+
+| approx. rel. res. after  1      iterations: 2.492413e-01 |
+| approx. rel. res. after  2      iterations: 5.069047e-02 |
+| approx. rel. res. after  3      iterations: 1.385877e-02 |
+| approx. rel. res. after  4      iterations: 3.749979e-03 |
+| approx. rel. res. after  5      iterations: 9.571847e-04 |
+| approx. rel. res. after  6      iterations: 3.397855e-04 |
+| approx. rel. res. after  7      iterations: 8.532403e-05 |
+| approx. rel. res. after  8      iterations: 2.998778e-05 |
+| approx. rel. res. after  9      iterations: 7.651765e-06 |
+| approx. rel. res. after  10     iterations: 2.643986e-06 |
+| approx. rel. res. after  11     iterations: 6.906429e-07 |
+| approx. rel. res. after  12     iterations: 2.358937e-07 |
+| approx. rel. res. after  13     iterations: 6.094459e-08 |
+| approx. rel. res. after  14     iterations: 2.104974e-08 |
+| approx. rel. res. after  15     iterations: 5.323983e-09 |
+| approx. rel. res. after  16     iterations: 1.798248e-09 |
++----------------------------------------------------------+
+
++----------------------------------------------------------+
+|       FGMRES iterations: 16     coarse average: 1439.44   |
+| exact relative residual: ||r||/||b|| = 1.798248e-09      |
+| elapsed wall clock time: 15.4638  seconds                |
+|        coarse grid time: 13.3620  seconds (86.4%)        |
+|  consumed core minutes*: 1.06e+03 (solve only)           |
+|    max used mem/MPIproc: 4.36e-01 GB                     |
++----------------------------------------------------------+
+*: only correct if #MPIprocs*#threads == #CPUs
+
+ Coarse grid peformance:      7850.46 Gflop/s
+
+
++----------------------------------------------------------+
+| approx. rel. res. after  1      iterations: 2.698836e-01 |
+| approx. rel. res. after  2      iterations: 5.702520e-02 |
+| approx. rel. res. after  3      iterations: 1.585084e-02 |
+| approx. rel. res. after  4      iterations: 4.394920e-03 |
+| approx. rel. res. after  5      iterations: 1.235918e-03 |
+| approx. rel. res. after  6      iterations: 3.210187e-04 |
+| approx. rel. res. after  7      iterations: 1.098504e-04 |
+| approx. rel. res. after  8      iterations: 2.784909e-05 |
+| approx. rel. res. after  9      iterations: 9.546681e-06 |
+| approx. rel. res. after  10     iterations: 2.465669e-06 |
+| approx. rel. res. after  11     iterations: 8.525229e-07 |
+| approx. rel. res. after  12     iterations: 2.124535e-07 |
+| approx. rel. res. after  13     iterations: 7.400975e-08 |
+| approx. rel. res. after  14     iterations: 1.878147e-08 |
+| approx. rel. res. after  15     iterations: 6.663227e-09 |
+| approx. rel. res. after  16     iterations: 1.693561e-09 |
++----------------------------------------------------------+
+
++----------------------------------------------------------+
+|       FGMRES iterations: 16     coarse average: 1418.31   |
+| exact relative residual: ||r||/||b|| = 1.693561e-09      |
+| elapsed wall clock time: 15.3917  seconds                |
+|        coarse grid time: 13.2914  seconds (86.4%)        |
+|  consumed core minutes*: 1.05e+03 (solve only)           |
+|    max used mem/MPIproc: 4.36e-01 GB                     |
++----------------------------------------------------------+
+*: only correct if #MPIprocs*#threads == #CPUs
+
+ Coarse grid peformance:      7776.29 Gflop/s
+
+
+depth: 0, updating mu to 0.000000 
+depth: 1, updating mu to 0.000000 
+depth: 2, updating mu to 0.000000 
++----------------------------------------------------------+
+| approx. rel. res. after  1      iterations: 2.634639e-01 |
+| approx. rel. res. after  2      iterations: 5.824013e-02 |
+| approx. rel. res. after  3      iterations: 1.991463e-02 |
+| approx. rel. res. after  4      iterations: 4.776441e-03 |
+| approx. rel. res. after  5      iterations: 1.650318e-03 |
+| approx. rel. res. after  6      iterations: 4.127212e-04 |
+| approx. rel. res. after  7      iterations: 1.419714e-04 |
+| approx. rel. res. after  8      iterations: 3.596018e-05 |
+| approx. rel. res. after  9      iterations: 1.241113e-05 |
+| approx. rel. res. after  10     iterations: 3.168074e-06 |
+| approx. rel. res. after  11     iterations: 1.118672e-06 |
+| approx. rel. res. after  12     iterations: 2.829356e-07 |
+| approx. rel. res. after  13     iterations: 9.731892e-08 |
+| approx. rel. res. after  14     iterations: 2.496011e-08 |
+| approx. rel. res. after  15     iterations: 8.814995e-09 |
+| approx. rel. res. after  16     iterations: 2.217119e-09 |
++----------------------------------------------------------+
+
++----------------------------------------------------------+
+|       FGMRES iterations: 16     coarse average: 1456.31   |
+| exact relative residual: ||r||/||b|| = 2.217119e-09      |
+| elapsed wall clock time: 15.5204  seconds                |
+|        coarse grid time: 13.4390  seconds (86.6%)        |
+|  consumed core minutes*: 1.06e+03 (solve only)           |
+|    max used mem/MPIproc: 4.36e-01 GB                     |
++----------------------------------------------------------+
+*: only correct if #MPIprocs*#threads == #CPUs
+
+ Coarse grid peformance:      7896.97 Gflop/s
+
+
++----------------------------------------------------------+
+| approx. rel. res. after  1      iterations: 2.426723e-01 |
+| approx. rel. res. after  2      iterations: 5.220245e-02 |
+| approx. rel. res. after  3      iterations: 1.649900e-02 |
+| approx. rel. res. after  4      iterations: 4.658078e-03 |
+| approx. rel. res. after  5      iterations: 1.204927e-03 |
+| approx. rel. res. after  6      iterations: 4.287057e-04 |
+| approx. rel. res. after  7      iterations: 1.075507e-04 |
+| approx. rel. res. after  8      iterations: 3.677017e-05 |
+| approx. rel. res. after  9      iterations: 9.572190e-06 |
+| approx. rel. res. after  10     iterations: 3.318830e-06 |
+| approx. rel. res. after  11     iterations: 8.318399e-07 |
+| approx. rel. res. after  12     iterations: 2.821433e-07 |
+| approx. rel. res. after  13     iterations: 7.169803e-08 |
+| approx. rel. res. after  14     iterations: 2.497672e-08 |
+| approx. rel. res. after  15     iterations: 6.451075e-09 |
+| approx. rel. res. after  16     iterations: 2.172030e-09 |
++----------------------------------------------------------+
+
++----------------------------------------------------------+
+|       FGMRES iterations: 16     coarse average: 1455.81   |
+| exact relative residual: ||r||/||b|| = 2.172030e-09      |
+| elapsed wall clock time: 15.6698  seconds                |
+|        coarse grid time: 13.5853  seconds (86.7%)        |
+|  consumed core minutes*: 1.07e+03 (solve only)           |
+|    max used mem/MPIproc: 4.36e-01 GB                     |
++----------------------------------------------------------+
+*: only correct if #MPIprocs*#threads == #CPUs
+
+ Coarse grid peformance:      7809.21 Gflop/s
+
+
++----------------------------------------------------------+
+| approx. rel. res. after  1      iterations: 2.565205e-01 |
+| approx. rel. res. after  2      iterations: 5.469634e-02 |
+| approx. rel. res. after  3      iterations: 1.665011e-02 |
+| approx. rel. res. after  4      iterations: 4.690292e-03 |
+| approx. rel. res. after  5      iterations: 1.210739e-03 |
+| approx. rel. res. after  6      iterations: 4.235235e-04 |
+| approx. rel. res. after  7      iterations: 1.064478e-04 |
+| approx. rel. res. after  8      iterations: 3.643667e-05 |
+| approx. rel. res. after  9      iterations: 9.573452e-06 |
+| approx. rel. res. after  10     iterations: 3.279476e-06 |
+| approx. rel. res. after  11     iterations: 8.356727e-07 |
+| approx. rel. res. after  12     iterations: 2.871155e-07 |
+| approx. rel. res. after  13     iterations: 7.251610e-08 |
+| approx. rel. res. after  14     iterations: 2.526687e-08 |
+| approx. rel. res. after  15     iterations: 6.432017e-09 |
+| approx. rel. res. after  16     iterations: 2.187310e-09 |
++----------------------------------------------------------+
+
++----------------------------------------------------------+
+|       FGMRES iterations: 16     coarse average: 1417.81   |
+| exact relative residual: ||r||/||b|| = 2.187310e-09      |
+| elapsed wall clock time: 15.7109  seconds                |
+|        coarse grid time: 13.6018  seconds (86.6%)        |
+|  consumed core minutes*: 1.07e+03 (solve only)           |
+|    max used mem/MPIproc: 4.36e-01 GB                     |
++----------------------------------------------------------+
+*: only correct if #MPIprocs*#threads == #CPUs
+
+ Coarse grid peformance:      7596.18 Gflop/s
+
+
++----------------------------------------------------------+
+| approx. rel. res. after  1      iterations: 2.535029e-01 |
+| approx. rel. res. after  2      iterations: 5.185065e-02 |
+| approx. rel. res. after  3      iterations: 1.602310e-02 |
+| approx. rel. res. after  4      iterations: 4.461742e-03 |
+| approx. rel. res. after  5      iterations: 1.141760e-03 |
+| approx. rel. res. after  6      iterations: 3.966687e-04 |
+| approx. rel. res. after  7      iterations: 1.005019e-04 |
+| approx. rel. res. after  8      iterations: 3.416589e-05 |
+| approx. rel. res. after  9      iterations: 8.805471e-06 |
+| approx. rel. res. after  10     iterations: 3.052508e-06 |
+| approx. rel. res. after  11     iterations: 7.795168e-07 |
+| approx. rel. res. after  12     iterations: 2.703090e-07 |
+| approx. rel. res. after  13     iterations: 6.919250e-08 |
+| approx. rel. res. after  14     iterations: 2.408572e-08 |
+| approx. rel. res. after  15     iterations: 6.171889e-09 |
+| approx. rel. res. after  16     iterations: 2.095144e-09 |
++----------------------------------------------------------+
+
++----------------------------------------------------------+
+|       FGMRES iterations: 16     coarse average: 1444.62   |
+| exact relative residual: ||r||/||b|| = 2.095144e-09      |
+| elapsed wall clock time: 15.9130  seconds                |
+|        coarse grid time: 13.8073  seconds (86.8%)        |
+|  consumed core minutes*: 1.09e+03 (solve only)           |
+|    max used mem/MPIproc: 4.36e-01 GB                     |
++----------------------------------------------------------+
+*: only correct if #MPIprocs*#threads == #CPUs
+
+ Coarse grid peformance:      7624.62 Gflop/s
+
+
++----------------------------------------------------------+
+| approx. rel. res. after  1      iterations: 2.534972e-01 |
+| approx. rel. res. after  2      iterations: 5.564649e-02 |
+| approx. rel. res. after  3      iterations: 1.765118e-02 |
+| approx. rel. res. after  4      iterations: 4.987902e-03 |
+| approx. rel. res. after  5      iterations: 1.280430e-03 |
+| approx. rel. res. after  6      iterations: 4.386832e-04 |
+| approx. rel. res. after  7      iterations: 1.136942e-04 |
+| approx. rel. res. after  8      iterations: 3.974717e-05 |
+| approx. rel. res. after  9      iterations: 1.002212e-05 |
+| approx. rel. res. after  10     iterations: 3.625129e-06 |
+| approx. rel. res. after  11     iterations: 9.196087e-07 |
+| approx. rel. res. after  12     iterations: 3.240412e-07 |
+| approx. rel. res. after  13     iterations: 8.376921e-08 |
+| approx. rel. res. after  14     iterations: 2.952957e-08 |
+| approx. rel. res. after  15     iterations: 7.591045e-09 |
+| approx. rel. res. after  16     iterations: 2.584288e-09 |
++----------------------------------------------------------+
+
++----------------------------------------------------------+
+|       FGMRES iterations: 16     coarse average: 1434.81   |
+| exact relative residual: ||r||/||b|| = 2.584288e-09      |
+| elapsed wall clock time: 16.0963  seconds                |
+|        coarse grid time: 13.9716  seconds (86.8%)        |
+|  consumed core minutes*: 1.10e+03 (solve only)           |
+|    max used mem/MPIproc: 4.36e-01 GB                     |
++----------------------------------------------------------+
+*: only correct if #MPIprocs*#threads == #CPUs
+
+ Coarse grid peformance:      7483.80 Gflop/s
+
+
++----------------------------------------------------------+
+| approx. rel. res. after  1      iterations: 2.586000e-01 |
+| approx. rel. res. after  2      iterations: 5.790778e-02 |
+| approx. rel. res. after  3      iterations: 1.716886e-02 |
+| approx. rel. res. after  4      iterations: 4.548335e-03 |
+| approx. rel. res. after  5      iterations: 1.554998e-03 |
+| approx. rel. res. after  6      iterations: 3.934384e-04 |
+| approx. rel. res. after  7      iterations: 1.360941e-04 |
+| approx. rel. res. after  8      iterations: 3.464068e-05 |
+| approx. rel. res. after  9      iterations: 1.186919e-05 |
+| approx. rel. res. after  10     iterations: 3.045233e-06 |
+| approx. rel. res. after  11     iterations: 1.061500e-06 |
+| approx. rel. res. after  12     iterations: 2.714107e-07 |
+| approx. rel. res. after  13     iterations: 9.318161e-08 |
+| approx. rel. res. after  14     iterations: 2.359801e-08 |
+| approx. rel. res. after  15     iterations: 8.395780e-09 |
+| approx. rel. res. after  16     iterations: 2.082028e-09 |
++----------------------------------------------------------+
+
++----------------------------------------------------------+
+|       FGMRES iterations: 16     coarse average: 1446.38   |
+| exact relative residual: ||r||/||b|| = 2.082028e-09      |
+| elapsed wall clock time: 15.9260  seconds                |
+|        coarse grid time: 13.8085  seconds (86.7%)        |
+|  consumed core minutes*: 1.09e+03 (solve only)           |
+|    max used mem/MPIproc: 4.36e-01 GB                     |
++----------------------------------------------------------+
+*: only correct if #MPIprocs*#threads == #CPUs
+
+ Coarse grid peformance:      7633.21 Gflop/s
+
+
++----------------------------------------------------------+
+| approx. rel. res. after  1      iterations: 2.568190e-01 |
+| approx. rel. res. after  2      iterations: 5.418652e-02 |
+| approx. rel. res. after  3      iterations: 1.567599e-02 |
+| approx. rel. res. after  4      iterations: 4.383892e-03 |
+| approx. rel. res. after  5      iterations: 1.140352e-03 |
+| approx. rel. res. after  6      iterations: 4.001591e-04 |
+| approx. rel. res. after  7      iterations: 9.977836e-05 |
+| approx. rel. res. after  8      iterations: 3.402763e-05 |
+| approx. rel. res. after  9      iterations: 8.630435e-06 |
+| approx. rel. res. after  10     iterations: 3.004733e-06 |
+| approx. rel. res. after  11     iterations: 7.680199e-07 |
+| approx. rel. res. after  12     iterations: 2.645332e-07 |
+| approx. rel. res. after  13     iterations: 6.922795e-08 |
+| approx. rel. res. after  14     iterations: 2.482828e-08 |
+| approx. rel. res. after  15     iterations: 6.276120e-09 |
+| approx. rel. res. after  16     iterations: 2.159778e-09 |
++----------------------------------------------------------+
+
++----------------------------------------------------------+
+|       FGMRES iterations: 16     coarse average: 1419.69   |
+| exact relative residual: ||r||/||b|| = 2.159778e-09      |
+| elapsed wall clock time: 15.6442  seconds                |
+|        coarse grid time: 13.5324  seconds (86.5%)        |
+|  consumed core minutes*: 1.07e+03 (solve only)           |
+|    max used mem/MPIproc: 4.36e-01 GB                     |
++----------------------------------------------------------+
+*: only correct if #MPIprocs*#threads == #CPUs
+
+ Coarse grid peformance:      7645.20 Gflop/s
+
+
++----------------------------------------------------------+
+| approx. rel. res. after  1      iterations: 2.681815e-01 |
+| approx. rel. res. after  2      iterations: 5.592137e-02 |
+| approx. rel. res. after  3      iterations: 1.651609e-02 |
+| approx. rel. res. after  4      iterations: 4.528596e-03 |
+| approx. rel. res. after  5      iterations: 1.227518e-03 |
+| approx. rel. res. after  6      iterations: 3.158956e-04 |
+| approx. rel. res. after  7      iterations: 1.051369e-04 |
+| approx. rel. res. after  8      iterations: 2.623115e-05 |
+| approx. rel. res. after  9      iterations: 9.221284e-06 |
+| approx. rel. res. after  10     iterations: 2.297945e-06 |
+| approx. rel. res. after  11     iterations: 7.921766e-07 |
+| approx. rel. res. after  12     iterations: 2.058047e-07 |
+| approx. rel. res. after  13     iterations: 7.099757e-08 |
+| approx. rel. res. after  14     iterations: 1.776953e-08 |
+| approx. rel. res. after  15     iterations: 6.144885e-09 |
+| approx. rel. res. after  16     iterations: 1.545518e-09 |
++----------------------------------------------------------+
+
++----------------------------------------------------------+
+|       FGMRES iterations: 16     coarse average: 1444.19   |
+| exact relative residual: ||r||/||b|| = 1.545518e-09      |
+| elapsed wall clock time: 15.7426  seconds                |
+|        coarse grid time: 13.6501  seconds (86.7%)        |
+|  consumed core minutes*: 1.07e+03 (solve only)           |
+|    max used mem/MPIproc: 4.36e-01 GB                     |
++----------------------------------------------------------+
+*: only correct if #MPIprocs*#threads == #CPUs
+
+ Coarse grid peformance:      7710.09 Gflop/s
+
+
++----------------------------------------------------------+
+| approx. rel. res. after  1      iterations: 2.539645e-01 |
+| approx. rel. res. after  2      iterations: 5.419884e-02 |
+| approx. rel. res. after  3      iterations: 1.497457e-02 |
+| approx. rel. res. after  4      iterations: 3.876965e-03 |
+| approx. rel. res. after  5      iterations: 1.337879e-03 |
+| approx. rel. res. after  6      iterations: 3.432780e-04 |
+| approx. rel. res. after  7      iterations: 1.153760e-04 |
+| approx. rel. res. after  8      iterations: 2.919173e-05 |
+| approx. rel. res. after  9      iterations: 1.017191e-05 |
+| approx. rel. res. after  10     iterations: 2.574873e-06 |
+| approx. rel. res. after  11     iterations: 8.808682e-07 |
+| approx. rel. res. after  12     iterations: 2.227824e-07 |
+| approx. rel. res. after  13     iterations: 7.928030e-08 |
+| approx. rel. res. after  14     iterations: 2.036356e-08 |
+| approx. rel. res. after  15     iterations: 7.102141e-09 |
+| approx. rel. res. after  16     iterations: 1.829430e-09 |
++----------------------------------------------------------+
+
++----------------------------------------------------------+
+|       FGMRES iterations: 16     coarse average: 1395.94   |
+| exact relative residual: ||r||/||b|| = 1.829430e-09      |
+| elapsed wall clock time: 15.2801  seconds                |
+|        coarse grid time: 13.1743  seconds (86.2%)        |
+|  consumed core minutes*: 1.04e+03 (solve only)           |
+|    max used mem/MPIproc: 4.36e-01 GB                     |
++----------------------------------------------------------+
+*: only correct if #MPIprocs*#threads == #CPUs
+
+ Coarse grid peformance:      7721.66 Gflop/s
+
+
++----------------------------------------------------------+
+| approx. rel. res. after  1      iterations: 2.497990e-01 |
+| approx. rel. res. after  2      iterations: 5.174587e-02 |
+| approx. rel. res. after  3      iterations: 1.522404e-02 |
+| approx. rel. res. after  4      iterations: 4.262875e-03 |
+| approx. rel. res. after  5      iterations: 1.078769e-03 |
+| approx. rel. res. after  6      iterations: 3.672322e-04 |
+| approx. rel. res. after  7      iterations: 9.056563e-05 |
+| approx. rel. res. after  8      iterations: 3.034626e-05 |
+| approx. rel. res. after  9      iterations: 7.670566e-06 |
+| approx. rel. res. after  10     iterations: 2.671216e-06 |
+| approx. rel. res. after  11     iterations: 6.642767e-07 |
+| approx. rel. res. after  12     iterations: 2.347008e-07 |
+| approx. rel. res. after  13     iterations: 6.095412e-08 |
+| approx. rel. res. after  14     iterations: 2.087017e-08 |
+| approx. rel. res. after  15     iterations: 5.244265e-09 |
+| approx. rel. res. after  16     iterations: 1.780879e-09 |
++----------------------------------------------------------+
+
++----------------------------------------------------------+
+|       FGMRES iterations: 16     coarse average: 1413.25   |
+| exact relative residual: ||r||/||b|| = 1.780879e-09      |
+| elapsed wall clock time: 15.4917  seconds                |
+|        coarse grid time: 13.3841  seconds (86.4%)        |
+|  consumed core minutes*: 1.06e+03 (solve only)           |
+|    max used mem/MPIproc: 4.36e-01 GB                     |
++----------------------------------------------------------+
+*: only correct if #MPIprocs*#threads == #CPUs
+
+ Coarse grid peformance:      7694.88 Gflop/s
+
+
++----------------------------------------------------------+
+| approx. rel. res. after  1      iterations: 2.494585e-01 |
+| approx. rel. res. after  2      iterations: 5.098086e-02 |
+| approx. rel. res. after  3      iterations: 1.378244e-02 |
+| approx. rel. res. after  4      iterations: 3.663204e-03 |
+| approx. rel. res. after  5      iterations: 9.887104e-04 |
+| approx. rel. res. after  6      iterations: 2.548071e-04 |
+| approx. rel. res. after  7      iterations: 8.568664e-05 |
+| approx. rel. res. after  8      iterations: 2.155580e-05 |
+| approx. rel. res. after  9      iterations: 7.732104e-06 |
+| approx. rel. res. after  10     iterations: 1.941406e-06 |
+| approx. rel. res. after  11     iterations: 6.971568e-07 |
+| approx. rel. res. after  12     iterations: 1.826049e-07 |
+| approx. rel. res. after  13     iterations: 6.504799e-08 |
+| approx. rel. res. after  14     iterations: 1.640395e-08 |
+| approx. rel. res. after  15     iterations: 5.642932e-09 |
+| approx. rel. res. after  16     iterations: 1.435902e-09 |
++----------------------------------------------------------+
+
++----------------------------------------------------------+
+|       FGMRES iterations: 16     coarse average: 1435.50   |
+| exact relative residual: ||r||/||b|| = 1.435902e-09      |
+| elapsed wall clock time: 15.9435  seconds                |
+|        coarse grid time: 13.8321  seconds (86.8%)        |
+|  consumed core minutes*: 1.09e+03 (solve only)           |
+|    max used mem/MPIproc: 4.36e-01 GB                     |
++----------------------------------------------------------+
+*: only correct if #MPIprocs*#threads == #CPUs
+
+ Coarse grid peformance:      7562.91 Gflop/s
+
+
++----------------------------------------------------------+
+| approx. rel. res. after  1      iterations: 2.663699e-01 |
+| approx. rel. res. after  2      iterations: 5.291044e-02 |
+| approx. rel. res. after  3      iterations: 1.368626e-02 |
+| approx. rel. res. after  4      iterations: 3.438165e-03 |
+| approx. rel. res. after  5      iterations: 1.159274e-03 |
+| approx. rel. res. after  6      iterations: 2.998490e-04 |
+| approx. rel. res. after  7      iterations: 1.053459e-04 |
+| approx. rel. res. after  8      iterations: 2.680868e-05 |
+| approx. rel. res. after  9      iterations: 9.249710e-06 |
+| approx. rel. res. after  10     iterations: 2.351178e-06 |
+| approx. rel. res. after  11     iterations: 8.340180e-07 |
+| approx. rel. res. after  12     iterations: 2.085461e-07 |
+| approx. rel. res. after  13     iterations: 7.047954e-08 |
+| approx. rel. res. after  14     iterations: 1.781376e-08 |
+| approx. rel. res. after  15     iterations: 5.995087e-09 |
+| approx. rel. res. after  16     iterations: 1.534551e-09 |
++----------------------------------------------------------+
+
++----------------------------------------------------------+
+|       FGMRES iterations: 16     coarse average: 1415.06   |
+| exact relative residual: ||r||/||b|| = 1.534551e-09      |
+| elapsed wall clock time: 15.6458  seconds                |
+|        coarse grid time: 13.5386  seconds (86.5%)        |
+|  consumed core minutes*: 1.07e+03 (solve only)           |
+|    max used mem/MPIproc: 4.36e-01 GB                     |
++----------------------------------------------------------+
+*: only correct if #MPIprocs*#threads == #CPUs
+
+ Coarse grid peformance:      7616.85 Gflop/s
+
+
+Done up & dn inversion in 376.867 sec
+Smearing the propagator sink
+	col=0, spin=0
+	col=1, spin=0
+	col=2, spin=0
+	col=0, spin=1
+	col=1, spin=1
+	col=2, spin=1
+	col=0, spin=2
+	col=1, spin=2
+	col=2, spin=2
+	col=0, spin=3
+	col=1, spin=3
+	col=2, spin=3
+Done smearing in 33.9295 sec
+Done meson correlator in 0.746767 sec
+Done nucleon correlator in 1.29017 sec
+Wrote /gpfs/work/pr74yo/di56sof3/cA2.XX.64/mu0p0009/Corr/0-0350//mesons_sx51sy63sz46st003_gN90a0p2_aN50a0p5.h5 in 15.4729 sec, 0.64629 GBytes/sec
+Wrote /gpfs/work/pr74yo/di56sof3/cA2.XX.64/mu0p0009/Corr/0-0350//nucleons_sx51sy63sz46st003_gN90a0p2_aN50a0p5.h5 in 19.4858 sec, 3.28445 GBytes/sec
+Done source, coords (t, x, y, z) = (3, 51, 63, 46), in 464.939 sec
