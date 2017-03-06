@@ -111,6 +111,8 @@ __must__ make available:
     - [`nucleons_sx51sy63sz46st003_gN90a0p2_aN50a0p5.h5`][nucleons]
     - [`mesons_sx51sy63sz46st003_gN90a0p2_aN50a0p5.h5`][mesons]
 
+    Note the size of these files, namely 65 GB and 11 GB respectively.
+
 
 [mg]: http://github.com/sbacchio/DDalphaAMG
 [qhg]: http://github.com/g-koutsou/QuaHoG
@@ -122,7 +124,7 @@ __must__ make available:
 [0.8]: https://github.com/lattice/quda/tree/release/0.8.x
 [hs-bench]: https://github.com/g-koutsou/hadstruct-progs/tree/bench
 [hs-quda]: https://github.com/g-koutsou/hadstruct-progs/tree/quda
-[nucleons]: https://
-[mesons]: https://
+[nucleons]: https://www.dropbox.com/s/jqaehwbejzw5xa6/nucleons_sx51sy63sz46st003_gN90a0p2_aN50a0p5.h5
+[mesons]: https://www.dropbox.com/s/fpoyy2zb7gnrq4y/mesons_sx51sy63sz46st003_gN90a0p2_aN50a0p5.h5
 [gpu-log]: ./gpu-log.txt
 [cpu-log]: ./cpu-log.txt
