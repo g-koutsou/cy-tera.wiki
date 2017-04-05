@@ -1,0 +1,151 @@
+Plaquette = 0.6037391243
+QUDA 0.8.0 (git v0.8.0-8-gb307b00)
+Found device 0: Tesla P100-PCIE-16GB
+Using device 0: Tesla P100-PCIE-16GB
+Loaded 437 sets of cached parameters from .//tunecache.tsv
+Plaquette according to QUDA = 0.6037391243
+3D APE smear in 72.0686 sec
+3D APE plaquette = 0.8291698698
+Source coords (t, x, y, z) = (189, 51, 63, 46)
+Smearing the source
+	col=0, spin=0
+	col=1, spin=0
+	col=2, spin=0
+	col=0, spin=1
+	col=1, spin=1
+	col=2, spin=1
+	col=0, spin=2
+	col=1, spin=2
+	col=2, spin=2
+	col=0, spin=3
+	col=1, spin=3
+	col=2, spin=3
+Done smearing in 256.442 sec
+CG: Convergence at 2745 iterations, L2 relative residual: iterated = 4.995796e-09, true = 4.995796e-09
+Done: 2745 iter / 51.5608 secs = 13339.6 Gflops, total time = 52.4057 secs
+CG: Convergence at 2738 iterations, L2 relative residual: iterated = 4.967964e-09, true = 4.967964e-09
+Done: 2738 iter / 51.3577 secs = 13358.3 Gflops, total time = 52.0021 secs
+CG: Convergence at 2724 iterations, L2 relative residual: iterated = 4.992768e-09, true = 4.992768e-09
+Done: 2724 iter / 51.2019 secs = 13330.5 Gflops, total time = 51.8433 secs
+CG: Convergence at 2740 iterations, L2 relative residual: iterated = 4.980820e-09, true = 4.980820e-09
+Done: 2740 iter / 51.6681 secs = 13287.7 Gflops, total time = 52.3216 secs
+CG: Convergence at 2771 iterations, L2 relative residual: iterated = 4.991319e-09, true = 4.991319e-09
+Done: 2771 iter / 52.5504 secs = 13212.1 Gflops, total time = 53.1952 secs
+CG: Convergence at 2753 iterations, L2 relative residual: iterated = 4.963268e-09, true = 4.963268e-09
+Done: 2753 iter / 51.658 secs = 13353.2 Gflops, total time = 52.305 secs
+CG: Convergence at 2740 iterations, L2 relative residual: iterated = 4.944997e-09, true = 4.944997e-09
+Done: 2740 iter / 51.3739 secs = 13363.8 Gflops, total time = 52.0198 secs
+CG: Convergence at 2763 iterations, L2 relative residual: iterated = 4.977833e-09, true = 4.977833e-09
+Done: 2763 iter / 51.9008 secs = 13338.9 Gflops, total time = 52.5454 secs
+CG: Convergence at 2761 iterations, L2 relative residual: iterated = 4.999349e-09, true = 4.999349e-09
+Done: 2761 iter / 52.0393 secs = 13293.8 Gflops, total time = 52.6853 secs
+CG: Convergence at 2735 iterations, L2 relative residual: iterated = 4.977718e-09, true = 4.977718e-09
+Done: 2735 iter / 51.5683 secs = 13289.2 Gflops, total time = 52.218 secs
+CG: Convergence at 2741 iterations, L2 relative residual: iterated = 4.941316e-09, true = 4.941316e-09
+Done: 2741 iter / 51.4399 secs = 13351.5 Gflops, total time = 52.0859 secs
+CG: Convergence at 2772 iterations, L2 relative residual: iterated = 4.950487e-09, true = 4.950487e-09
+Done: 2772 iter / 51.9183 secs = 13377.8 Gflops, total time = 52.5672 secs
+CG: Convergence at 2752 iterations, L2 relative residual: iterated = 4.948091e-09, true = 4.948091e-09
+Done: 2752 iter / 51.5386 secs = 13379.3 Gflops, total time = 52.1833 secs
+CG: Convergence at 2741 iterations, L2 relative residual: iterated = 4.987895e-09, true = 4.987895e-09
+Done: 2741 iter / 51.5504 secs = 13322.9 Gflops, total time = 52.1958 secs
+CG: Convergence at 2727 iterations, L2 relative residual: iterated = 4.995115e-09, true = 4.995115e-09
+Done: 2727 iter / 51.1913 secs = 13348 Gflops, total time = 51.8356 secs
+CG: Convergence at 2738 iterations, L2 relative residual: iterated = 4.985499e-09, true = 4.985499e-09
+Done: 2738 iter / 51.3417 secs = 13362.4 Gflops, total time = 51.9869 secs
+CG: Convergence at 2773 iterations, L2 relative residual: iterated = 4.994791e-09, true = 4.994791e-09
+Done: 2773 iter / 51.9012 secs = 13387 Gflops, total time = 52.5463 secs
+CG: Convergence at 2755 iterations, L2 relative residual: iterated = 4.981588e-09, true = 4.981588e-09
+Done: 2755 iter / 51.5185 secs = 13399.1 Gflops, total time = 52.162 secs
+CG: Convergence at 2740 iterations, L2 relative residual: iterated = 4.983351e-09, true = 4.983351e-09
+Done: 2740 iter / 51.4312 secs = 13348.9 Gflops, total time = 52.081 secs
+CG: Convergence at 2767 iterations, L2 relative residual: iterated = 4.998933e-09, true = 4.998933e-09
+Done: 2767 iter / 51.9349 secs = 13349.4 Gflops, total time = 52.5807 secs
+CG: Convergence at 2763 iterations, L2 relative residual: iterated = 4.987251e-09, true = 4.987251e-09
+Done: 2763 iter / 52.0919 secs = 13290 Gflops, total time = 52.7375 secs
+CG: Convergence at 2738 iterations, L2 relative residual: iterated = 4.979540e-09, true = 4.979540e-09
+Done: 2738 iter / 51.4735 secs = 13328.2 Gflops, total time = 52.1205 secs
+CG: Convergence at 2741 iterations, L2 relative residual: iterated = 4.986768e-09, true = 4.986768e-09
+Done: 2741 iter / 51.2836 secs = 13392.2 Gflops, total time = 51.9271 secs
+CG: Convergence at 2768 iterations, L2 relative residual: iterated = 4.984135e-09, true = 4.984135e-09
+Done: 2768 iter / 51.7706 secs = 13396.6 Gflops, total time = 52.4138 secs
+Done up & dn inversion in 1261.87 sec
+Smearing the propagator sink
+	col=0, spin=0
+	col=1, spin=0
+	col=2, spin=0
+	col=0, spin=1
+	col=1, spin=1
+	col=2, spin=1
+	col=0, spin=2
+	col=1, spin=2
+	col=2, spin=2
+	col=0, spin=3
+	col=1, spin=3
+	col=2, spin=3
+Done smearing in 513.338 sec
+Done meson correlator in 33.8695 sec
+Done nucleon correlator in 66.5146 sec
+Wrote /scratch/snx3000/koutsou/cA2.60.64/Corr//mesons_sx51sy63sz46st189_gN90a0p2_aN50a0p5.h5 in 28.3631 sec, 0.528857 GBytes/sec
+Wrote /scratch/snx3000/koutsou/cA2.60.64/Corr//nucleons_sx51sy63sz46st189_gN90a0p2_aN50a0p5.h5 in 105.487 sec, 0.910067 GBytes/sec
+Done source, coords (t, x, y, z) = (189, 51, 63, 46), in 2266.24 sec
+
+               initQuda Total time = 0.703436 secs
+
+          loadGaugeQuda Total time = 0.85774 secs
+              download     = 0.801434 secs (  93.4%), with        1 calls at 8.014340e+05 us per call
+                  init     = 0.054677 secs (  6.37%), with        1 calls at 5.467700e+04 us per call
+               compute     = 0.001616 secs ( 0.188%), with        1 calls at 1.616000e+03 us per call
+                  free     = 0.000006 secs (0.0007%), with        1 calls at 6.000000e+00 us per call
+     total accounted       = 0.857733 secs (   100%)
+     total missing         = 0.000007 secs (0.000816%)
+
+       createCloverQuda Total time = 0.10145 secs
+                  init     = 0.003229 secs (  3.18%), with        2 calls at 1.614500e+03 us per call
+               compute     = 0.098219 secs (  96.8%), with        1 calls at 9.821900e+04 us per call
+     total accounted       = 0.101448 secs (   100%)
+     total missing         = 0.000002 secs (0.00197%)
+
+         loadCloverQuda Total time = 0.144344 secs
+                  init     = 0.003857 secs (  2.67%), with        2 calls at 1.928500e+03 us per call
+               compute     = 0.140486 secs (  97.3%), with        1 calls at 1.404860e+05 us per call
+     total accounted       = 0.144343 secs (   100%)
+     total missing         = 0.000001 secs (0.000693%)
+
+             invertQuda Total time = 1254.96 secs
+              download     = 7.362246 secs ( 0.587%), with       24 calls at 3.067602e+05 us per call
+                upload     = 5.229632 secs ( 0.417%), with       24 calls at 2.179013e+05 us per call
+                  init     = 0.986087 secs (0.0786%), with       24 calls at 4.108696e+04 us per call
+              preamble     = 0.000016 secs (1.27e-06%), with       24 calls at 6.666667e-01 us per call
+               compute     = 1239.264763 secs (  98.7%), with       24 calls at 5.163603e+07 us per call
+              epilogue     = 0.872187 secs (0.0695%), with       24 calls at 3.634112e+04 us per call
+                  free     = 0.009058 secs (0.000722%), with       24 calls at 3.774167e+02 us per call
+     total accounted       = 1253.723989 secs (  99.9%)
+     total missing         = 1.240914 secs (0.0989%)
+
+               plaqQuda Total time = 0.143694 secs
+                  init     = 0.001456 secs (  1.01%), with        2 calls at 7.280000e+02 us per call
+               compute     = 0.040825 secs (  28.4%), with        1 calls at 4.082500e+04 us per call
+                 comms     = 0.101412 secs (  70.6%), with        1 calls at 1.014120e+05 us per call
+     total accounted       = 0.143693 secs (   100%)
+     total missing         = 0.000001 secs (0.000696%)
+
+                endQuda Total time = 0.215028 secs
+
+       initQuda-endQuda Total time = 2345.06 secs
+
+                   QUDA Total time = 1257.03 secs
+              download     = 8.163679 secs ( 0.649%), with       25 calls at 3.265472e+05 us per call
+                upload     = 5.229638 secs ( 0.416%), with       24 calls at 2.179016e+05 us per call
+                  init     = 1.049307 secs (0.0835%), with       31 calls at 3.384861e+04 us per call
+              preamble     = 0.000010 secs (7.96e-07%), with       24 calls at 4.166667e-01 us per call
+               compute     = 1239.447689 secs (  98.6%), with       27 calls at 4.590547e+07 us per call
+              epilogue     = 0.872188 secs (0.0694%), with       24 calls at 3.634117e+04 us per call
+                  free     = 0.009065 secs (0.000721%), with       25 calls at 3.626000e+02 us per call
+     total accounted       = 1254.872988 secs (  99.8%)
+     total missing         = 2.156157 secs ( 0.172%)
+
+Device memory used = 7741.8 MB
+Page-locked host memory used = 1144.0 MB
+Total host memory used >= 1288.0 MB
+
