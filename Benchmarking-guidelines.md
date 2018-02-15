@@ -1,6 +1,6 @@
 # Instructions for benchmark report
 
-These are instructions on how to prepare the benchmark report for
+These are instructions on how to prepare the QCD benchmark report for
 CyI/HPCF/CyTera/2017.
 
 The main benchmark program is the same for all architectures,
