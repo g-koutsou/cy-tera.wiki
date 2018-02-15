@@ -1,12 +1,12 @@
 # Instructions for benchmark report
 
 These are instructions on how to prepare the benchmark report for
-CyI/CaSToRC/CoPACoc/2017.
+CyI/HPCF/CyTera/2017.
 
 The main benchmark program is the same for all architectures,
 providing interfaces to two solver libraries:
 
-* [`DDalphaAMG`][mg] for CPUs and Intel Xeon Phi
+* [`DDalphaAMG`][mg] for CPUs
 
 * [`QUDA`][quda] for NVIDIA GPUs
 
@@ -24,7 +24,7 @@ providing interfaces to two solver libraries:
    [`HDF5`][hdf5] and [`Mini-XML`][mxml].
 
 1. Build the solver libraries:
-	* For CPUs or Intel Xeon Phi Build [`DDalphaAMG`][mg]. Instructions
+	* For CPUs build [`DDalphaAMG`][mg]. Instructions
       are in the `README`. [`DDalphaAMG`][mg] requires
 	  [`c-lime`][lime]. It also uses SSE intrinsics, which can be
 	  turned off by omitting the `-DSSE` flag.
@@ -39,7 +39,7 @@ providing interfaces to two solver libraries:
 		- `QUDA_MPI`, set to `ON`
 
 1. Build [`hadstruct-progs`][main].
-	* For CPUs or Intel Xeon Phi, checkout the [`bench`][hs-bench] branch.
+	* For CPUs, checkout the [`bench`][hs-bench] branch.
 
 	* For GPUs, checkout the [`quda`][hs-quda] branch.
 
@@ -65,10 +65,10 @@ includes run-time parameters. Use the one provided in
 the problem size that will be used. The entries in these files that
 should be modified are:
 
-* The location of the configuration file downloaded from Dropbox,
+* The full path of the configuration file downloaded from Dropbox,
   which should be entered between the `</config>` tags.
 
-* The directory where the output data will be written, which should be
+* The full path of the directory where the output data will be written, which should be
   entered between the `</corrs-dir>` and `</props-dir>` tags.
 
 * The number of processes, which should be entered between the
@@ -81,23 +81,25 @@ should be modified are:
 
 ## Reporting requirements
 
-The benchmark __must__ be run on the __whole system__. Tenderers
-__must__ make available:
+One benchmark __must__ be run using __all GPUs of the system__ and one
+benchmark __must__ be run using __all CPUs of the system__. Additional
+runs __must__ be carried out for evaluating the system scalability,
+and are detailed in the tender document. In addition:
 
-1. The output of the run, i.e. a file containing the output to
-  `stdout`. We include an example from a run on GPUs using QUDA for
-  both the [`64c192`][gpu-64c192-log] and [`64c128`][gpu-64c128-log]
-  problem sizes. We include an example from a run on CPUs using
-  DDalphaAMG for the [`64c128`][cpu-64c128-log] problem size. From
-  this output we will determine the computational performance of the
-  system based on the Gflops reported, as well as the I/O to storage
-  achieved based on the write
-  speed reported at the end.  
+1. Tenderers __must__ make available the output of the run, i.e. a
+   file containing the output to `stdout`. We include an example from
+   a run on GPUs using QUDA for both the [`64c192`][gpu-64c192-log]
+   and [`64c128`][gpu-64c128-log] problem sizes. We include an example
+   from a run on CPUs using DDalphaAMG for the
+   [`64c128`][cpu-64c128-log] problem size. From this output we will
+   determine the computational performance of the system based on the
+   Gflops reported, as well as the I/O to storage achieved based on
+   the write speed reported at the end.  
 
     __Note for GPU runs__: when running the GPU code, make sure to set
    the environment variable `QUDA_RESOURCE_PATH` and run the benchmark
    __at least twice__ without changing `px`,`py`,`pz`,`pt`. During the
-   first run of any combination of parameters, QUDA will sweep
+   first run of any combination of parameters, QUDA will try
    multiple set-ups (e.g. CUDA threads per block) to find the optimal,
    potentially affecting the timing and therefore performance
    reported. After the first run ends successfully, the result of the
@@ -105,7 +107,7 @@ __must__ make available:
    `QUDA_RESOURCE_PATH`. Subsequent runs will use this file giving
    faster time-to-solution.
 
-1. Access to the two files created in the `</corrs-dir>` directory as specified in `run-*.ini.xml` input file. The two files will have file names:  
+1. Tenderers __must__ make available the two files created in the `</corrs-dir>` directory as specified in the input file `run-*.ini.xml`. The two files will have file names:  
 
     - `mesons_sx51sy63sz46st003_gN90a0p2_aN50a0p5.h5`  
     - `nucleons_sx51sy63sz46st003_gN90a0p2_aN50a0p5.h5`  
