@@ -8,7 +8,7 @@ providing interfaces to two solver libraries:
 
 * [`DDalphaAMG`][mg] for CPUs
 
-* [`QUDA`][quda] for NVIDIA GPUs
+* [`QUDA`][quda] for GPUs
 
 ## Dependencies and order of build:
 1. Build the [c-lime][lime], [Mini-XML][mxml], and [HDF5][hdf5]
@@ -29,7 +29,7 @@ providing interfaces to two solver libraries:
 	  [`c-lime`][lime]. It also uses SSE intrinsics, which can be
 	  turned off by omitting the `-DSSE` flag.
 
-	* For NVIDIA GPUs, checkout branch [`release/0.8.x`][0.8] of
+	* For GPUs, checkout branch [`release/0.8.x`][0.8] of
       [`QUDA`][quda]. Use the
       [instructions for compiling with CMake](https://github.com/lattice/quda/wiki/Building-QUDA-with-cmake). Important
       CMake configuration parameters to include are:
