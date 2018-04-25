@@ -38,7 +38,7 @@ providing interfaces to two solver libraries:
 		- `QUDA_DIRAC_TWISTED_CLOVER`, set to `ON`
 		- `QUDA_MPI`, set to `ON`  
 
-	The code has been tested with `sm_60` on Pascal GPUs.
+		The code has been tested with `sm_60` on Pascal GPUs.
 
 1. Build [`hadstruct-progs`][main].
 	* For CPUs, checkout the [`bench`][hs-bench] branch.
