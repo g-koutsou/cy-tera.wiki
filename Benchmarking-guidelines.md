@@ -29,7 +29,7 @@ providing interfaces to two solver libraries:
 	  [`c-lime`][lime]. It also uses SSE intrinsics, which can be
 	  turned off by omitting the `-DSSE` flag.
 
-	* For GPUs, checkout branch [`release/0.9.x`][0.9] of
+	* For GPUs, checkout branch [`develop`][develop] of
       [`QUDA`][quda]. Use the
       [instructions for compiling with CMake](https://github.com/lattice/quda/wiki/Building-QUDA-with-cmake). Important
       CMake configuration parameters to include are:
@@ -38,7 +38,7 @@ providing interfaces to two solver libraries:
 		- `QUDA_DIRAC_TWISTED_CLOVER`, set to `ON`
 		- `QUDA_MPI`, set to `ON`  
 
-	The code has been tested with `sm_60` on Pascal GPUs.
+	The code has been tested with `sm_60` on Pascal GPUs with QUDA [`develop`][develop] branch commit [`fdd8e97081ecc90dbd895974cd349a941d43c640`][commit] and CUDA 9.1.85.
 
 1. Build [`hadstruct-progs`][main].
 	* For CPUs, checkout the [`bench`][hs-bench] branch.
@@ -140,7 +140,8 @@ and are detailed in the tender document. In addition:
 [lime]: http://github.com/usqcd-software/c-lime
 [mxml]: https://github.com/sharpee/mxml
 [HDF5]: https://www.hdfgroup.org/
-[0.9]: https://github.com/lattice/quda/tree/release/0.9.x
+[develop]: https://github.com/lattice/quda/tree/develop
+[commit]: https://github.com/lattice/quda/commit/fdd8e97081ecc90dbd895974cd349a941d43c640
 [hs-bench]: https://github.com/g-koutsou/hadstruct-progs/tree/bench
 [hs-quda]: https://github.com/g-koutsou/hadstruct-progs/tree/quda
 [nucleons_64c128]: https://www.dropbox.com/s/jqaehwbejzw5xa6/nucleons_sx51sy63sz46st003_gN90a0p2_aN50a0p5.h5
