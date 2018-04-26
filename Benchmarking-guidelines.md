@@ -30,15 +30,16 @@ providing interfaces to two solver libraries:
 	  turned off by omitting the `-DSSE` flag.
 
 	* For GPUs, checkout branch [`develop`][develop] of
-      [`QUDA`][quda]. Use the
+      [`QUDA`][quda]. The benchmark has been tested with `sm_60` on
+      Pascal GPUs with QUDA [`develop`][develop] branch commit
+      [`fdd8e97081ecc90dbd895974cd349a941d43c640`][commit] and
+      CUDA 9.1.85. Use the
       [instructions for compiling with CMake](https://github.com/lattice/quda/wiki/Building-QUDA-with-cmake). Important
       CMake configuration parameters to include are:
 		- `CMAKE_BUILD_TYPE`, set to `RELEASE`
 		- `QUDA_GPU_ARCH`, set to `sm_60` for Pascal GPUs or `sm_70` for Volta. 
 		- `QUDA_DIRAC_TWISTED_CLOVER`, set to `ON`
-		- `QUDA_MPI`, set to `ON`  
-
-	The code has been tested with `sm_60` on Pascal GPUs with QUDA [`develop`][develop] branch commit [`fdd8e97081ecc90dbd895974cd349a941d43c640`][commit] and CUDA 9.1.85.
+		- `QUDA_MPI`, set to `ON`
 
 1. Build [`hadstruct-progs`][main].
 	* For CPUs, checkout the [`bench`][hs-bench] branch.
